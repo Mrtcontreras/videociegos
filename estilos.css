@@ -146,14 +146,6 @@ div.tarjeta + div.tarjeta { margin-top: 1rem; }
 }
 .portada h1.logo img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
 
-/* ---------- Efecto 3D: títulos como una imagen 3D vista sin gafas ---------- */
-h1:not(.logo), h2 {
-  text-shadow: -2px 0 rgba(232, 54, 79, 0.85), 2px 0 rgba(63, 208, 230, 0.85);
-  transition: text-shadow 0.25s ease;
-}
-h1:not(.logo):hover, h2:hover {
-  text-shadow: -5px 0 rgba(232, 54, 79, 0.85), 5px 0 rgba(63, 208, 230, 0.85);
-}
 
 /* ---------- Logro secreto ---------- */
 .solo-lector {
@@ -188,6 +180,5 @@ h1:not(.logo):hover, h2:hover {
 @keyframes logro-entra { from { transform: translateY(120%); opacity: 0; } to { transform: none; opacity: 1; } }
 
 @media (prefers-reduced-motion: reduce) {
-  h1:not(.logo), h2 { transition: none; }
   .logro.entra { animation: none; }
 }
