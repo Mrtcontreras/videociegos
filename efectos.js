@@ -56,7 +56,7 @@
 
 
   /* Botón «Jugador 1»: despliega la foto de Sergio */
-  document.querySelectorAll(".boton-jugador").forEach(function (b) {
+  document.querySelectorAll(".boton-jugador, .boton-desplegar").forEach(function (b) {
     var objetivo = document.getElementById(b.getAttribute("aria-controls"));
     if (!objetivo) return;
     b.addEventListener("click", function () {

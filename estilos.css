@@ -130,8 +130,8 @@ div.tarjeta + div.tarjeta { margin-top: 1rem; }
 
 /* Top 10 */
 .ranking { list-style: none; counter-reset: puesto; padding: 0; margin: 0; display: grid; gap: 0.9rem; max-width: 42rem; }
-.ranking li { counter-increment: puesto; position: relative; padding-left: 4.5rem; }
-.ranking li::before {
+.ranking > li { counter-increment: puesto; position: relative; padding-left: 4.5rem; }
+.ranking > li::before {
   content: counter(puesto);
   position: absolute; left: 1.25rem; top: 1.15rem;
   width: 2.3rem; height: 2.3rem; display: grid; place-items: center;
@@ -196,4 +196,16 @@ div.tarjeta + div.tarjeta { margin-top: 1rem; }
 .ficha-desplegable { cursor: pointer; }
 .ficha-desplegable:hover { border-color: var(--acento); }
 .tarjeta .pista-jugador { margin: 0.4rem 0 0; font-size: 0.9rem; font-weight: 700; color: var(--acento); }
-.boton-jugador[aria-expanded="true"] ~ .pista-jugador, .boton-jugador[aria-expanded="true"] ~ .resumen-jugador { display: none; }
+.boton-jugador[aria-expanded="true"] ~ .pista-jugador, .boton-desplegar[aria-expanded="true"] ~ .pista-jugador, .boton-jugador[aria-expanded="true"] ~ .resumen-jugador { display: none; }
+
+/* ---------- Top 10 desplegable ---------- */
+.boton-desplegar {
+  font: inherit; font-weight: 800; font-size: 1.15rem; color: var(--texto);
+  background: none; border: 0; padding: 0; text-align: left; cursor: pointer;
+}
+.boton-desplegar::after { content: " ▸"; color: var(--acento); }
+.boton-desplegar[aria-expanded="true"]::after { content: " ▾"; }
+.tarjeta .titulo-opciones { margin: 0.8rem 0 0.3rem; font-weight: 800; color: var(--texto); }
+.opciones { margin: 0; padding-left: 1.2rem; }
+.opciones li { margin: 0.25rem 0; color: var(--suave); font-size: 1.02rem; }
+.ficha-completa > p + p { margin-top: 0.6rem; }
