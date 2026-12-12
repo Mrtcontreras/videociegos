@@ -109,7 +109,7 @@ h2 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 1.25rem; font-weight: 900
 .campo label span { color: var(--acento); }
 .campo input, .campo textarea {
   width: 100%; font: inherit; color: var(--texto);
-  background: var(--fondo); border: 1px solid var(--borde); border-radius: 8px; padding: 0.7rem 0.9rem;
+  background: var(--fondo); border: 2px solid #7a7396; border-radius: 8px; padding: 0.7rem 0.9rem;
 }
 .campo input:focus, .campo textarea:focus { border-color: var(--acento); outline: 2px solid var(--acento); outline-offset: 0; }
 .campo textarea { resize: vertical; min-height: 8rem; }
