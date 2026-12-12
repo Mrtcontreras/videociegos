@@ -56,8 +56,8 @@ header { border-bottom: 1px solid var(--borde); }
 .boton { display: inline-block; padding: 0.8rem 1.4rem; border-radius: 10px; font-weight: 800; text-decoration: none; font-size: 1.05rem; }
 .boton-principal { background: var(--acento); color: var(--fondo); }
 .boton-principal:hover { filter: brightness(1.08); }
-.boton-secundario { border: 2px solid var(--borde); color: var(--texto); }
-.boton-secundario:hover { border-color: var(--acento); }
+.boton-secundario { background: var(--acento); color: var(--fondo); }
+.boton-secundario:hover { filter: brightness(1.08); }
 
 /* Cabecera de páginas interiores */
 .titulo-pagina { padding-top: 3rem; padding-bottom: 0.5rem; }
