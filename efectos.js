@@ -1,5 +1,5 @@
 /* Efectos de Videociegos: logro secreto con el código Konami
-   (↑ ↑ ↓ ↓ ← → ← → B A) o con el botón «Pulsa START» del pie de página. */
+   (↑ ↑ ↓ ↓ ← → ← → B A). */
 (function () {
   /* ====== MENSAJE SECRETO: cámbialo por el tuyo ====== */
   var TITULO = "¡Logro desbloqueado: nivel 40!";
@@ -50,6 +50,4 @@
     else pos = (k === codigo[0]) ? 1 : 0;
   });
 
-  var boton = document.querySelector(".boton-start");
-  if (boton) boton.addEventListener("click", function () { desbloquear(boton); });
 })();

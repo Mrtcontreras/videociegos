@@ -9,4 +9,4 @@
 
 ## Efectos
 
-- **Logro secreto:** al teclear ↑ ↑ ↓ ↓ ← → ← → B A (el código Konami), o al pulsar el botón «Pulsa START» del pie de página, aparece un mensaje y el lector de pantalla lo lee. Para cambiar el mensaje, abre `efectos.js` y edita `MENSAJE` al principio del archivo.
+- **Logro secreto:** al teclear ↑ ↑ ↓ ↓ ← → ← → B A (el código Konami), aparece un mensaje y el lector de pantalla lo lee. Para cambiar el mensaje, abre `efectos.js` y edita `MENSAJE` al principio del archivo.
