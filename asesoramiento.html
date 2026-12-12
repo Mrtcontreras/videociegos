@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asesoramiento · Videociegos</title>
+  <meta name="description" content="Asesoramiento de accesibilidad para jugadores ciegos: Videociegos ayuda a estudios y desarrolladores.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Press+Start+2P&display=swap">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header>
+    <div class="contenedor barra">
+      <a class="marca" href="index.html">Video<span>ciegos</span></a>
+      <nav class="menu" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="fotos.html">Fotos</a></li>
+          <li><a href="articulos.html">Artículos</a></li>
+          <li><a href="medios.html">En los medios</a></li>
+          <li><a href="asesoramiento.html" aria-current="page">Asesoramiento</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="contenedor titulo-pagina">
+      <h1>Asesoramiento</h1>
+      <p>¿Estás haciendo un videojuego? Te ayudamos a que también puedan jugarlo las personas ciegas.</p>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div class="contenedor">
+      <section class="bloque" aria-labelledby="titulo-que">
+        <h2 id="titulo-que">¿Cómo podemos ayudarte?</h2>
+        <div class="texto">
+          <p>Si estás haciendo un juego y quieres que también lo puedan disfrutar las personas ciegas, nos encantará echarte una mano. Lo probamos como lo jugaría cualquier jugador ciego y te contamos, con calma y en detalle, qué funciona, qué se atasca y qué cambios marcarían la diferencia.</p>
+          <p>Da igual que sea un estudio grande o un proyecto de dos personas, que esté en idea o a punto de salir: cuanto antes hablemos, más fácil es.</p>
+        </div>
+      </section>
+
+      <section class="bloque" aria-labelledby="titulo-form">
+        <h2 id="titulo-form">Déjanos tus datos</h2>
+        <!--
+          El formulario envía los mensajes a videociegos@gmail.com a través de FormSubmit (formsubmit.co), gratis y sin registro.
+          IMPORTANTE: la primera vez que alguien lo envíe, llegará a videociegos@gmail.com un correo de FormSubmit para activarlo.
+          Hay que pulsar el botón de ese correo. Desde entonces, cada mensaje llegará directamente a esa bandeja.
+        -->
+        <form class="formulario" action="https://formsubmit.co/videociegos@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nueva consulta de asesoramiento desde la web de Videociegos">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" id="siguiente" value="">
+          <div class="trampa" aria-hidden="true">
+            <label for="honey">No rellenes este campo</label>
+            <input type="text" name="_honey" id="honey" tabindex="-1" autocomplete="off">
+          </div>
+
+          <p class="nota">Los campos marcados con asterisco son obligatorios.</p>
+
+          <div class="campo">
+            <label for="nombre">Nombre <span aria-hidden="true">*</span></label>
+            <input type="text" id="nombre" name="Nombre" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="email">Correo electrónico <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="campo">
+            <label for="estudio">Estudio o empresa</label>
+            <input type="text" id="estudio" name="Estudio o empresa" autocomplete="organization">
+          </div>
+          <div class="campo">
+            <label for="juego">Juego o proyecto</label>
+            <input type="text" id="juego" name="Juego o proyecto">
+          </div>
+          <div class="campo">
+            <label for="mensaje">Cuéntanos qué necesitas <span aria-hidden="true">*</span></label>
+            <textarea id="mensaje" name="Mensaje" rows="6" required></textarea>
+          </div>
+          <button type="submit">Enviar mensaje</button>
+        </form>
+        <script>
+          document.getElementById("siguiente").value = new URL("gracias.html", location.href).href;
+        </script>
+
+        <p class="alternativa">¿Prefieres escribirnos directamente? Nuestro correo es <a href="mailto:videociegos@gmail.com">videociegos@gmail.com</a>.</p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <p class="fin">¡Gracias por jugar!</p>
+      <p>Videociegos · Sergio Vera Valencia y Miguel Ángel Sequí · En X: <a href="https://x.com/videociegos">@videociegos</a></p>
+    </div>
+  </footer>
+</body>
+</html>

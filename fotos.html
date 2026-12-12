@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fotos · Videociegos</title>
+  <meta name="description" content="Fotos de Videociegos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Press+Start+2P&display=swap">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header>
+    <div class="contenedor barra">
+      <a class="marca" href="index.html">Video<span>ciegos</span></a>
+      <nav class="menu" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="fotos.html" aria-current="page">Fotos</a></li>
+          <li><a href="articulos.html">Artículos</a></li>
+          <li><a href="medios.html">En los medios</a></li>
+          <li><a href="asesoramiento.html">Asesoramiento</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="contenedor titulo-pagina">
+      <h1>Fotos</h1>
+      <p>Capturas de la aventura.</p>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div class="contenedor">
+      <!--
+        Cómo poner las fotos:
+        1. Sube tus fotos a una carpeta llamada "fotos" en el repositorio, con los nombres foto1.jpg, foto2.jpg, foto3.jpg...
+        2. En cada foto, cambia el texto de alt="..." por una descripción de lo que se ve. Es lo que leerá el lector de pantalla.
+        3. Cambia el pie de foto (figcaption) o bórralo.
+        Para añadir más fotos, copia un bloque <figure>...</figure> completo. Si una foto no existe, no se muestra.
+      -->
+      <section class="bloque" aria-label="Galería de fotos">
+        <div class="galeria">
+          <figure>
+            <img src="fotos/foto1.jpg" alt="Describe aquí la foto 1" loading="lazy" onerror="this.closest('figure').hidden = true">
+            <figcaption>Pie de foto 1</figcaption>
+          </figure>
+          <figure>
+            <img src="fotos/foto2.jpg" alt="Describe aquí la foto 2" loading="lazy" onerror="this.closest('figure').hidden = true">
+            <figcaption>Pie de foto 2</figcaption>
+          </figure>
+          <figure>
+            <img src="fotos/foto3.jpg" alt="Describe aquí la foto 3" loading="lazy" onerror="this.closest('figure').hidden = true">
+            <figcaption>Pie de foto 3</figcaption>
+          </figure>
+          <figure>
+            <img src="fotos/foto4.jpg" alt="Describe aquí la foto 4" loading="lazy" onerror="this.closest('figure').hidden = true">
+            <figcaption>Pie de foto 4</figcaption>
+          </figure>
+          <figure>
+            <img src="fotos/foto5.jpg" alt="Describe aquí la foto 5" loading="lazy" onerror="this.closest('figure').hidden = true">
+            <figcaption>Pie de foto 5</figcaption>
+          </figure>
+          <figure>
+            <img src="fotos/foto6.jpg" alt="Describe aquí la foto 6" loading="lazy" onerror="this.closest('figure').hidden = true">
+            <figcaption>Pie de foto 6</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <p class="fin">¡Gracias por jugar!</p>
+      <p>Videociegos · Sergio Vera Valencia y Miguel Ángel Sequí · En X: <a href="https://x.com/videociegos">@videociegos</a></p>
+    </div>
+  </footer>
+</body>
+</html>
