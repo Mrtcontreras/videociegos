@@ -75,4 +75,26 @@
       });
     }
   });
+
+  /* Listas largas: se ven las 4 primeras y un botón «Seguir leyendo» */
+  var VISIBLES = 4;
+  document.querySelectorAll("ul.tarjetas").forEach(function (lista) {
+    var items = Array.prototype.slice.call(lista.children);
+    if (items.length <= VISIBLES + 1) return;
+    var extra = items.slice(VISIBLES);
+    extra.forEach(function (li) { li.hidden = true; });
+    var boton = document.createElement("button");
+    boton.type = "button";
+    boton.className = "boton-seguir";
+    boton.setAttribute("aria-expanded", "false");
+    boton.textContent = "Seguir leyendo (" + extra.length + " más)";
+    lista.insertAdjacentElement("afterend", boton);
+    boton.addEventListener("click", function () {
+      var abierto = boton.getAttribute("aria-expanded") === "true";
+      extra.forEach(function (li) { li.hidden = abierto; });
+      boton.setAttribute("aria-expanded", String(!abierto));
+      boton.textContent = abierto ? "Seguir leyendo (" + extra.length + " más)" : "Ver menos";
+      if (!abierto) { var a = extra[0].querySelector("a"); if (a) a.focus(); }
+    });
+  });
 })();
