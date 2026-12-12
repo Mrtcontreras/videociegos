@@ -164,6 +164,8 @@ div.tarjeta + div.tarjeta { margin-top: 1rem; }
 .logro-icono { font-size: 2rem; margin: 0; line-height: 1; }
 .logro-titulo { margin: 0 0 0.3rem; font-weight: 900; color: var(--foco); }
 .logro-texto { margin: 0; }
+.logro-foto { display: block; width: 100%; height: auto; border-radius: 8px; margin: 0.4rem 0 0.8rem; }
+.logro { max-height: calc(100vh - 2rem); overflow-y: auto; }
 .logro > div { flex: 1 1 15rem; min-width: 0; }
 @media (max-width: 30rem) { .logro-cerrar { margin-left: auto; } }
 .logro-cerrar {
@@ -176,3 +178,18 @@ div.tarjeta + div.tarjeta { margin-top: 1rem; }
 @media (prefers-reduced-motion: reduce) {
   .logro.entra { animation: none; }
 }
+
+/* ---------- Botón «Jugador 1» que despliega la foto ---------- */
+.boton-jugador {
+  font-family: inherit; background: none; border: 2px solid var(--acento); border-radius: 999px;
+  padding: 0.15rem 0.75rem; cursor: pointer; margin-bottom: 0.35rem;
+  align-self: flex-start; width: fit-content;
+}
+.boton-jugador::after { content: " ▸"; }
+.boton-jugador[aria-expanded="true"]::after { content: " ▾"; }
+.boton-jugador:hover { background: var(--acento); color: var(--fondo); }
+.foto-jugador { display: block; width: 100%; max-width: 20rem; height: auto; border-radius: 10px; margin: 0.6rem 0 0.4rem; }
+.foto-jugador[hidden] { display: none; }
+.foto-jugador:not([hidden]) { animation: foto-entra 0.35s ease; }
+@keyframes foto-entra { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .foto-jugador:not([hidden]) { animation: none; } }
