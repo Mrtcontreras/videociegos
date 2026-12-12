@@ -193,3 +193,5 @@ div.tarjeta + div.tarjeta { margin-top: 1rem; }
 .foto-jugador:not([hidden]) { animation: foto-entra 0.35s ease; }
 @keyframes foto-entra { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .foto-jugador:not([hidden]) { animation: none; } }
+.ficha-desplegable { cursor: pointer; }
+.ficha-desplegable:hover { border-color: var(--acento); }
