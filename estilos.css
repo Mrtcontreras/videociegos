@@ -189,9 +189,11 @@ div.tarjeta + div.tarjeta { margin-top: 1rem; }
 .boton-jugador[aria-expanded="true"]::after { content: " ▾"; }
 .boton-jugador:hover { background: var(--acento); color: var(--fondo); }
 .foto-jugador { display: block; width: 100%; max-width: 20rem; height: auto; border-radius: 10px; margin: 0.6rem 0 0.4rem; }
-.foto-jugador[hidden] { display: none; }
-.foto-jugador:not([hidden]) { animation: foto-entra 0.35s ease; }
+.ficha-completa[hidden] { display: none; }
+.ficha-completa:not([hidden]) { animation: foto-entra 0.35s ease; }
 @keyframes foto-entra { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
-@media (prefers-reduced-motion: reduce) { .foto-jugador:not([hidden]) { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .ficha-completa:not([hidden]) { animation: none; } }
 .ficha-desplegable { cursor: pointer; }
 .ficha-desplegable:hover { border-color: var(--acento); }
+.tarjeta .pista-jugador { margin: 0.4rem 0 0; font-size: 0.9rem; font-weight: 700; color: var(--acento); }
+.boton-jugador[aria-expanded="true"] ~ .pista-jugador, .boton-jugador[aria-expanded="true"] ~ .resumen-jugador { display: none; }
