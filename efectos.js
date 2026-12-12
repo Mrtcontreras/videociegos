@@ -2,8 +2,8 @@
    (↑ ↑ ↓ ↓ ← → ← → B A) o con el botón «Pulsa START» del pie de página. */
 (function () {
   /* ====== MENSAJE SECRETO: cámbialo por el tuyo ====== */
-  var TITULO = "¡Logro secreto desbloqueado!";
-  var MENSAJE = "Jugador 1: esta web es un regalo para ti, Sergio, hecho con muchísimo cariño. Gracias por enseñarnos que para jugar no hace falta ver. ¡Que empiece la partida!";
+  var TITULO = "¡Logro desbloqueado: nivel 40!";
+  var MENSAJE = "Feliz cumpleaños, Sergio. Hoy subes al nivel 40, y qué partida llevas: volviste a jugar cuando parecía imposible y has abierto el camino para que otros jugadores ciegos también puedan hacerlo. Esta web es mi regalo, para que todo lo que has construido con Videociegos esté en un solo sitio. Estoy muy orgullosa de ti. Te quiero. ¡A por el siguiente nivel!";
   /* =================================================== */
 
   var aviso = document.createElement("div");
