@@ -127,3 +127,14 @@ footer p { margin: 0; }
 .tarjeta p a { color: var(--acento); font-size: 1rem; font-weight: 700; text-decoration: underline; }
 div.tarjeta { max-width: 40rem; }
 div.tarjeta + div.tarjeta { margin-top: 1rem; }
+
+/* Top 10 */
+.ranking { list-style: none; counter-reset: puesto; padding: 0; margin: 0; display: grid; gap: 0.9rem; max-width: 42rem; }
+.ranking li { counter-increment: puesto; position: relative; padding-left: 4.5rem; }
+.ranking li::before {
+  content: counter(puesto);
+  position: absolute; left: 1.25rem; top: 1.15rem;
+  width: 2.3rem; height: 2.3rem; display: grid; place-items: center;
+  border-radius: 50%; background: var(--acento); color: var(--fondo);
+  font-weight: 900; font-size: 1.05rem;
+}
