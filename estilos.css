@@ -124,3 +124,5 @@ h2 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 1.25rem; font-weight: 900
 /* Pie */
 footer { border-top: 1px solid var(--borde); padding: 2rem 0 2.5rem; color: var(--suave); font-size: 1rem; }
 footer p { margin: 0; }
+.tarjeta p a { color: var(--acento); font-size: 1rem; font-weight: 700; text-decoration: underline; }
+div.tarjeta { max-width: 40rem; }
