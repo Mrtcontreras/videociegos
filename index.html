@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Videociegos · Jugar sin ver</title>
+  <meta name="description" content="Videociegos, de Sergio Vera Valencia y Miguel Ángel Sequí: videojuegos y accesibilidad para personas con discapacidad, sobre todo visual.">
+  <link rel="canonical" href="https://mrtcontreras.github.io/videociegos/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Videociegos">
+  <meta property="og:title" content="Videociegos · Jugar sin ver">
+  <meta property="og:description" content="Videociegos, de Sergio Vera Valencia y Miguel Ángel Sequí: videojuegos y accesibilidad para personas con discapacidad, sobre todo visual.">
+  <meta property="og:url" content="https://mrtcontreras.github.io/videociegos/">
+  <meta property="og:image" content="https://mrtcontreras.github.io/videociegos/compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logotipo de Videociegos: unas gafas 3D en pixel art">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#13111c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap">
+  <link rel="icon" type="image/png" sizes="32x32" href="icono-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="icono.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="efectos.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header>
+    <div class="contenedor barra">
+      <nav class="menu" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="articulos.html">Artículos</a></li>
+          <li><a href="medios.html">En los medios</a></li>
+          <li><a href="colaboraciones.html">Colaboraciones</a></li>
+          <li><a href="top10.html">Top 10</a></li>
+          <li><a href="asesoramiento.html">Asesoramiento</a></li>
+          <li><a href="fotos.html">Fotos</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="contenedor portada">
+      <h1 class="logo"><img src="logo.png" alt="Videociegos" width="900" height="558"></h1>
+      <p class="antetitulo">Sergio Vera Valencia y Miguel Ángel Sequí</p>
+      <p class="lema">Videojuegos y accesibilidad para personas con discapacidad, sobre todo visual. Porque un buen juego tiene que poder disfrutarlo todo el mundo.</p>
+      <div class="botones-accion">
+        <a class="boton boton-principal" href="articulos.html">Leer los artículos</a>
+        <a class="boton boton-secundario" href="asesoramiento.html">Pedir asesoramiento</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div class="contenedor">
+      <section class="bloque" aria-labelledby="titulo-proyecto">
+        <h2 id="titulo-proyecto">¿Qué es Videociegos?</h2>
+        <div class="texto">
+          <p>Videociegos nació en 2022 de una idea muy sencilla: que cualquier persona, tenga la discapacidad que tenga, pueda coger el mando y jugar a lo mismo que todo el mundo. No a un juego especial, sino al de siempre. Su especialidad es la discapacidad visual, de la ceguera total a la baja visión, porque Sergio juega sin ver, pero mira la accesibilidad en su conjunto.</p>
+          <p>Para eso juegan, analizan cómo de accesible es cada juego, cuentan cuáles merecen la pena y ayudan a los estudios que quieren hacerlo mejor.</p>
+        </div>
+      </section>
+
+      <section class="bloque" aria-labelledby="titulo-equipo">
+        <h2 id="titulo-equipo">Quiénes somos</h2>
+        <ul class="tarjetas">
+          <li class="tarjeta">
+            <button type="button" class="jugador boton-jugador" aria-expanded="false" aria-controls="ficha-sergio">Jugador 1</button>
+            <strong>Sergio Vera Valencia</strong>
+            <p class="resumen-jugador">Conquense, doctor en competencia lectora, director del festival de novela negra Las Casas Ahorcadas y jugador desde que los mandos llevaban cable. Juega sin mirar la pantalla y cuenta qué funciona y qué no.</p>
+            <p class="pista-jugador" aria-hidden="true">Pulsa para descubrir al jugador 1</p>
+            <div id="ficha-sergio" class="ficha-completa" hidden>
+              <img class="foto-jugador" src="fotos/sergio.jpg" width="500" height="500" alt="Retrato de Sergio de pie, apoyado en una pared de cemento gris azulado llena de grietas. Lleva americana negra, camisa blanca de rayas, vaqueros oscuros y zapatillas negras con rayas blancas, y tiene los brazos cruzados y la mirada al frente.">
+              <p>Conquense, doctor en competencia lectora y jugador desde que los mandos llevaban cable. Maestro de Inglés con el mejor expediente de su promoción en la Universidad de Castilla-La Mancha, psicopedagogo y orientador. Vamos, que lleva media vida indicando a los demás dónde está la salida.</p>
+              <p>En sus ratos libres, que según su mujer los tiene aunque nadie más los haya visto, dirige una banda organizada: Las Casas Ahorcadas. Empezó en 2010 como un club de lectura de novela negra y en 2013 se le fue de las manos hasta convertirse en el Festival Internacional de Novela Negra y Criminal Las Casas Ahorcadas. Allí los autores confiesan sin abogado y sin cobrar, cada temporada se investiga una temática distinta y hasta los críos salen del interrogatorio con ganas de leer. Él despacha más de cien libros al año, y no parece que piense entregarse.</p>
+              <p>A los videojuegos volvió con The Last of Us Parte II y desde entonces no suelta el mando. Juega sin mirar la pantalla y cuenta en primera persona qué funciona y qué no. Videociegos salió de una charla sobre accesibilidad en el IES Pedro Mercedes; hoy colabora con PlayStation y Xbox. Un festival, un proyecto y dos hijos pequeños a la vez: eso es jugar en modo difícil.</p>
+            </div>
+          </li>
+          <li class="tarjeta">
+            <span class="jugador">Jugador 2</span>
+            <strong>Miguel Ángel Sequí</strong>
+            <!-- Texto provisional escrito por Claude con lo publicado en prensa. Cámbialo si quieres. -->
+            <p>Programador. Coincidió con Sergio en el curso de especialización en videojuegos y realidad virtual del IES Pedro Mercedes de Cuenca, donde Sergio les contagió el interés por la accesibilidad. Desde entonces es la otra mitad de Videociegos y ha asesorado con él a estudios como el de Dark Atlas: Infernum.</p>
+          </li>
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <p>Videociegos · Sergio Vera Valencia y Miguel Ángel Sequí · En X: <a href="https://x.com/videociegos">@videociegos</a></p>
+    </div>
+  </footer>
+</body>
+</html>
