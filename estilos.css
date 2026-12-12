@@ -195,5 +195,3 @@ div.tarjeta + div.tarjeta { margin-top: 1rem; }
 @media (prefers-reduced-motion: reduce) { .foto-jugador:not([hidden]) { animation: none; } }
 .ficha-desplegable { cursor: pointer; }
 .ficha-desplegable:hover { border-color: var(--acento); }
-.ficha-desplegable { cursor: pointer; }
-.ficha-desplegable:hover { border-color: var(--acento); }
