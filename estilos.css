@@ -98,7 +98,7 @@ h2 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 1.25rem; font-weight: 900
 /* Fotos */
 .galeria { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1.25rem; }
 .galeria figure { margin: 0; background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 12px; overflow: hidden; }
-.galeria img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.galeria img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
 .galeria figcaption { padding: 0.8rem 1rem; color: var(--suave); font-size: 1rem; }
 
 /* Formulario */
