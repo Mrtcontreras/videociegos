@@ -126,3 +126,4 @@ footer { border-top: 1px solid var(--borde); padding: 2rem 0 2.5rem; color: var(
 footer p { margin: 0; }
 .tarjeta p a { color: var(--acento); font-size: 1rem; font-weight: 700; text-decoration: underline; }
 div.tarjeta { max-width: 40rem; }
+div.tarjeta + div.tarjeta { margin-top: 1rem; }
