@@ -69,6 +69,16 @@
     if (ficha) {
       ficha.classList.add("ficha-desplegable");
       ficha.addEventListener("click", function (e) {
+        if (e.target.closest("a, button")) return;
+        if (window.getSelection && String(window.getSelection())) return;
+        b.click();
+      });
+    }
+    /* También se despliega al pulsar en cualquier parte de la ficha */
+    var ficha = b.closest(".tarjeta");
+    if (ficha) {
+      ficha.classList.add("ficha-desplegable");
+      ficha.addEventListener("click", function (e) {
         if (e.target.closest(".boton-jugador, a")) return;
         b.click();
       });
