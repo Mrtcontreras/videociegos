@@ -107,4 +107,32 @@
       setTimeout(function () { destino.scrollIntoView(); b2.focus(); }, 50);
     }
   }
+
+  /* Buscador y filtros de Juegos favoritos */
+  var panel = document.getElementById("filtros-juegos");
+  if (panel) {
+    var juegos = Array.prototype.slice.call(document.querySelectorAll(".ranking > li"));
+    var caja = document.getElementById("buscar-juego");
+    var salida = document.getElementById("resultado-filtros");
+    var quitarTildes = function (t) { return t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
+    var filtrar = function () {
+      var texto = quitarTildes(caja.value.trim());
+      var modo = (panel.querySelector('input[name="modo"]:checked') || {}).value || "";
+      var pedidas = Array.prototype.map.call(panel.querySelectorAll('input[name="acc"]:checked'), function (c) { return c.value; });
+      var visibles = 0;
+      juegos.forEach(function (li) {
+        var nombre = quitarTildes(li.querySelector(".boton-desplegar").textContent);
+        var acc = (li.getAttribute("data-acc") || "").split(" ");
+        var ok = (!texto || nombre.indexOf(texto) !== -1) &&
+                 (!modo || li.getAttribute("data-modo") === modo) &&
+                 pedidas.every(function (p) { return acc.indexOf(p) !== -1; });
+        li.hidden = !ok;
+        if (ok) visibles++;
+      });
+      salida.textContent = visibles === juegos.length ? "" :
+        (visibles === 0 ? "Ningún juego cumple esos filtros." : (visibles === 1 ? "1 juego encontrado." : visibles + " juegos encontrados."));
+    };
+    caja.addEventListener("input", filtrar);
+    panel.addEventListener("change", filtrar);
+  }
 })();
