@@ -262,3 +262,4 @@ details.mas p { margin: 0; }
 .resultado-filtros { margin: 1rem 0 0; font-weight: 700; color: var(--acento); min-height: 1.4em; }
 .tarjeta .etiquetas-juego { margin: 0.35rem 0 0; font-size: 0.85rem; font-weight: 700; color: var(--acento); }
 .ranking > li[hidden] { display: none; }
+.tarjeta .plataformas-juego { margin: 0.2rem 0 0; font-size: 0.85rem; color: var(--suave); }
