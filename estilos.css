@@ -223,3 +223,12 @@ div.tarjeta + div.tarjeta { margin-top: 1rem; }
 .alias { font-weight: 700; color: var(--suave); }
 .tarjeta p.enlaces-persona { font-size: 1rem; }
 .tarjeta p.enlaces-persona a { color: var(--acento); font-size: 1rem; font-weight: 700; text-decoration: underline; }
+
+/* Texto desplegable */
+details.mas summary {
+  cursor: pointer; font-weight: 800; color: var(--acento); font-size: 1rem;
+  padding: 0.3rem 0; list-style-position: inside;
+}
+details.mas summary:hover { text-decoration: underline; }
+details.mas[open] summary { margin-bottom: 0.5rem; }
+details.mas p { margin: 0; }
