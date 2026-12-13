@@ -98,7 +98,7 @@
     });
   });
 
-  /* Si se llega con un enlace a una ficha (top10.html#juego), se despliega sola */
+  /* Si se llega con un enlace a una ficha (juegos-favoritos.html#juego), se despliega sola */
   if (location.hash.length > 1) {
     var destino = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     var b2 = destino && destino.querySelector(".boton-desplegar, .boton-jugador");
