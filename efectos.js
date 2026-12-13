@@ -97,4 +97,14 @@
       if (!abierto) { var a = extra[0].querySelector("a"); if (a) a.focus(); }
     });
   });
+
+  /* Si se llega con un enlace a una ficha (top10.html#juego), se despliega sola */
+  if (location.hash.length > 1) {
+    var destino = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    var b2 = destino && destino.querySelector(".boton-desplegar, .boton-jugador");
+    if (b2 && b2.getAttribute("aria-expanded") === "false") {
+      b2.click();
+      setTimeout(function () { destino.scrollIntoView(); b2.focus(); }, 50);
+    }
+  }
 })();

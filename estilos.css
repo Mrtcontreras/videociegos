@@ -246,3 +246,5 @@ details.mas p { margin: 0; }
 .premio-desc { color: var(--suave); }
 .premios strong { color: var(--texto); }
 .premios .medio { display: block; font-size: 0.9rem; color: var(--suave); }
+.premios strong a { color: var(--texto); text-decoration-color: var(--acento); text-underline-offset: 3px; }
+.ranking > li:target { outline: 3px solid var(--acento); outline-offset: 4px; }
