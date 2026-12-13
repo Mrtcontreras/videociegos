@@ -128,7 +128,7 @@ footer p { margin: 0; }
 div.tarjeta { max-width: 40rem; }
 div.tarjeta + div.tarjeta { margin-top: 1rem; }
 
-/* Juegos favoritos (antes Top 10) */
+/* Juegos favoritos */
 .ranking { list-style: none; counter-reset: puesto; padding: 0; margin: 0; display: grid; gap: 0.9rem; max-width: 42rem; }
 .ranking > li { position: relative; }
 
@@ -191,7 +191,7 @@ div.tarjeta + div.tarjeta { margin-top: 1rem; }
 .tarjeta .pista-jugador { margin: 0.4rem 0 0; font-size: 0.9rem; font-weight: 700; color: var(--acento); }
 .boton-jugador[aria-expanded="true"] ~ .pista-jugador, .boton-desplegar[aria-expanded="true"] ~ .pista-jugador, .boton-jugador[aria-expanded="true"] ~ .resumen-jugador { display: none; }
 
-/* ---------- Top 10 desplegable ---------- */
+/* ---------- Fichas desplegables de juegos ---------- */
 .boton-desplegar {
   font: inherit; font-weight: 800; font-size: 1.15rem; color: var(--texto);
   background: none; border: 0; padding: 0; text-align: left; cursor: pointer;
