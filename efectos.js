@@ -119,13 +119,18 @@
       var texto = quitarTildes(caja.value.trim());
       var modo = (panel.querySelector('input[name="modo"]:checked') || {}).value || "";
       var pedidas = Array.prototype.map.call(panel.querySelectorAll('input[name="acc"]:checked'), function (c) { return c.value; });
+      var plataformas = Array.prototype.map.call(panel.querySelectorAll('input[name="plat"]:checked'), function (c) { return c.value; });
+      var castellano = panel.querySelector('input[name="castellano"]:checked');
       var visibles = 0;
       juegos.forEach(function (li) {
         var nombre = quitarTildes(li.querySelector(".boton-desplegar").textContent);
         var acc = (li.getAttribute("data-acc") || "").split(" ");
+        var plat = (li.getAttribute("data-plat") || "").split(" ");
         var ok = (!texto || nombre.indexOf(texto) !== -1) &&
                  (!modo || li.getAttribute("data-modo") === modo) &&
-                 pedidas.every(function (p) { return acc.indexOf(p) !== -1; });
+                 pedidas.every(function (p) { return acc.indexOf(p) !== -1; }) &&
+                 (!plataformas.length || plataformas.some(function (p) { return plat.indexOf(p) !== -1; })) &&
+                 (!castellano || li.getAttribute("data-castellano") === "si");
         li.hidden = !ok;
         if (ok) visibles++;
       });
