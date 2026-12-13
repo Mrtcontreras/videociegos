@@ -241,3 +241,24 @@ details.mas p { margin: 0; }
 .premios .medio { display: block; font-size: 0.9rem; color: var(--suave); }
 .premios strong a { color: var(--texto); text-decoration-color: var(--acento); text-underline-offset: 3px; }
 .ranking > li:target { outline: 3px solid var(--acento); outline-offset: 4px; }
+
+/* ---------- Buscador y filtros de juegos ---------- */
+.filtros { max-width: 42rem; }
+.filtros h2 { font-size: 1.2rem; margin-bottom: 0.8rem; }
+.filtros > label { display: block; font-weight: 800; margin-bottom: 0.35rem; }
+.filtros input[type="search"] {
+  width: 100%; font: inherit; padding: 0.65rem 0.9rem; border-radius: 10px;
+  border: 2px solid var(--borde); background: var(--tarjeta); color: var(--texto);
+}
+.filtros input[type="search"]:focus { border-color: var(--acento); outline: none; }
+.filtros fieldset { border: 0; padding: 0; margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.filtros legend { font-weight: 800; margin-bottom: 0.5rem; padding: 0; width: 100%; }
+.filtros fieldset label {
+  display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer;
+  border: 2px solid var(--borde); border-radius: 999px; padding: 0.3rem 0.85rem; font-size: 0.95rem;
+}
+.filtros fieldset label:has(input:checked) { border-color: var(--acento); color: var(--acento); }
+.filtros input[type="checkbox"], .filtros input[type="radio"] { accent-color: var(--acento); }
+.resultado-filtros { margin: 1rem 0 0; font-weight: 700; color: var(--acento); min-height: 1.4em; }
+.tarjeta .etiquetas-juego { margin: 0.35rem 0 0; font-size: 0.85rem; font-weight: 700; color: var(--acento); }
+.ranking > li[hidden] { display: none; }
