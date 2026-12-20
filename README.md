@@ -18,3 +18,13 @@ FormSubmit se cae a menudo. Ahora el formulario se envía en segundo plano y, si
 Para usar Web3Forms, que es más fiable:
 1. Entra en https://web3forms.com, escribe videociegos@gmail.com y pide la clave (Access Key). Llega por correo.
 2. En `asesoramiento.html`, busca `data-web3forms=""` y pega la clave entre las comillas.
+
+## Versión en inglés
+
+Las páginas en inglés están en la carpeta `en/` y se generan solas a partir de las páginas en español:
+
+1. Las traducciones están en `herramientas/en.json` (texto en español → texto en inglés).
+2. Tras cambiar una página en español, ejecuta `python3 herramientas/traducir.py` para regenerar `en/`.
+3. Si añades un texto nuevo, añade también su traducción a `en.json`; si no, saldrá en español en la versión inglesa.
+
+Los titulares de prensa se dejan en español a propósito. El logro secreto (efectos.js) no se traduce.

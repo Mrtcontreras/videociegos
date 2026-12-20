@@ -274,3 +274,12 @@ details.mas p { margin: 0; }
   background: var(--acento); color: var(--fondo); border-radius: 10px; padding: 0.6rem 1.1rem;
 }
 .formulario button[disabled] { opacity: 0.6; cursor: wait; }
+
+/* ---------- Cambio de idioma ---------- */
+.barra { display: flex; align-items: flex-start; gap: 1rem; }
+.barra .menu { flex: 1; min-width: 0; }
+.cambio-idioma {
+  flex-shrink: 0; margin-top: 0.7rem; font-weight: 800; font-size: 0.95rem; text-decoration: none; white-space: nowrap;
+  color: var(--acento); border: 2px solid var(--acento); border-radius: 999px; padding: 0.25rem 0.8rem;
+}
+.cambio-idioma:hover { background: var(--acento); color: var(--fondo); }

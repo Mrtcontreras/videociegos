@@ -1,6 +1,8 @@
 /* Efectos de Videociegos: logro secreto con el código Konami
    (↑ ↑ ↓ ↓ ← → ← → B A). */
 (function () {
+  var EN = (document.documentElement.lang || "").indexOf("en") === 0;
+  var BASE_WEB = document.currentScript ? new URL(".", document.currentScript.src).href : "";
   /* ====== MENSAJE SECRETO: cámbialo por el tuyo ====== */
   var TITULO = "¡Logro desbloqueado: nivel 40!";
   var MENSAJE = "¡Muchas felicidades, Sergio! Hoy llegas al nivel 40 y empiezas una nueva década. Este año te ha traído muchas alegrías y también una gran tristeza. Con él cierras un ciclo: en estos diez años has pasado de tu pisito de soltero a tu casa familiar. Nosotros te acompañaremos en la siguiente partida, hasta que te toque enfrentarte al siguiente jefe: la crisis de los 50. Te queremos mucho.";
@@ -35,7 +37,7 @@
     caja.innerHTML = "";
     FOTOS.forEach(function (f) {
       var img = document.createElement("img");
-      img.className = "logro-foto"; img.src = f.src; img.alt = f.descripcion;
+      img.className = "logro-foto"; img.src = BASE_WEB + f.src; img.alt = f.descripcion;
       caja.appendChild(img);
     });
     aviso.hidden = false;
@@ -96,13 +98,13 @@
     boton.type = "button";
     boton.className = "boton-seguir";
     boton.setAttribute("aria-expanded", "false");
-    boton.textContent = "Seguir leyendo (" + extra.length + " más)";
+    boton.textContent = EN ? "Read more (" + extra.length + " more)" : "Seguir leyendo (" + extra.length + " más)";
     lista.insertAdjacentElement("afterend", boton);
     boton.addEventListener("click", function () {
       var abierto = boton.getAttribute("aria-expanded") === "true";
       extra.forEach(function (li) { li.hidden = abierto; });
       boton.setAttribute("aria-expanded", String(!abierto));
-      boton.textContent = abierto ? "Seguir leyendo (" + extra.length + " más)" : "Ver menos";
+      boton.textContent = abierto ? (EN ? "Read more (" + extra.length + " more)" : "Seguir leyendo (" + extra.length + " más)") : (EN ? "Show less" : "Ver menos");
       if (!abierto) { var a = extra[0].querySelector("a"); if (a) a.focus(); }
     });
   });
@@ -144,7 +146,8 @@
         if (ok) visibles++;
       });
       salida.textContent = visibles === juegos.length ? "" :
-        (visibles === 0 ? "Ningún juego cumple esos filtros." : (visibles === 1 ? "1 juego encontrado." : visibles + " juegos encontrados."));
+        (visibles === 0 ? (EN ? "No games match those filters." : "Ningún juego cumple esos filtros.") :
+         (visibles === 1 ? (EN ? "1 game found." : "1 juego encontrado.") : visibles + (EN ? " games found." : " juegos encontrados.")));
     };
     caja.addEventListener("input", filtrar);
     panel.addEventListener("change", filtrar);
