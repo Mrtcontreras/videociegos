@@ -7,7 +7,7 @@ from bs4 import BeautifulSoup, Comment
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://mrtcontreras.github.io/videociegos/"
 PAGINAS = ['index.html','articulos.html','medios.html','eventos.html','colaboraciones.html',
-           'juegos-favoritos.html','videociegoty.html','asesoramiento.html','fotos.html','gracias.html']
+           'juegos-favoritos.html','videociegoty.html','asesoramiento.html','fotos.html','gracias.html','preguntas-frecuentes.html']
 T = json.load(open(os.path.join(RAIZ,'herramientas','en.json'), encoding='utf-8'))
 ATTRS = ['alt','aria-label','placeholder','title']
 norm = lambda s: ' '.join(s.split())
