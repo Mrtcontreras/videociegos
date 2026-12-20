@@ -289,3 +289,9 @@ details.mas p { margin: 0; }
 .faq h3:first-child { margin-top: 0; }
 .faq ul, .faq ol { margin: 0 0 1.1rem; padding-left: 1.4rem; }
 .faq li { margin-bottom: 0.5rem; }
+
+/* ---------- Iconos de los juegos (decorativos) ---------- */
+.tarjeta[id] { position: relative; }
+.icono-juego { position: absolute; top: 1rem; right: 1rem; width: 48px; height: 48px; image-rendering: pixelated; pointer-events: none; }
+.tarjeta[id] > .boton-desplegar { padding-right: 3.5rem; }
+.icono-premio { width: 32px; height: 32px; image-rendering: pixelated; vertical-align: middle; margin-right: 0.5rem; }

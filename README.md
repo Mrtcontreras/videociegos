@@ -28,3 +28,7 @@ Las páginas en inglés están en la carpeta `en/` y se generan solas a partir d
 3. Si añades un texto nuevo, añade también su traducción a `en.json`; si no, saldrá en español en la versión inglesa.
 
 Los titulares de prensa se dejan en español a propósito. El logro secreto (efectos.js) no se traduce.
+
+## Iconos de los juegos
+
+Los iconos de Juegos favoritos y VideocieGOTY son dibujos originales en pixel art (carpeta `iconos/`), generados con `python3 herramientas/iconos.py`. Son decorativos (`alt=""`), así que el lector de pantalla los salta. Para un juego nuevo, añade su dibujo en ese script con el mismo nombre que el `id` de su ficha.
