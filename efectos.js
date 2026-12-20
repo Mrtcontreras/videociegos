@@ -3,7 +3,7 @@
 (function () {
   /* ====== MENSAJE SECRETO: cámbialo por el tuyo ====== */
   var TITULO = "¡Logro desbloqueado: nivel 40!";
-  var MENSAJE = "¡Muchas felicidades, Sergio! Hoy llegas al nivel 40 y empiezas una nueva década. Este año te ha traído muchas alegrías y también una gran tristeza. Con él cierras un ciclo: en estos diez años has pasado de tu pisito de soltero a tu casa familiar. Nosotros te acompañaremos en la siguiente partida, hasta que te toque enfrentarte al jefe final: la crisis de los 50. Te queremos mucho.";
+  var MENSAJE = "¡Muchas felicidades, Sergio! Hoy llegas al nivel 40 y empiezas una nueva década. Este año te ha traído muchas alegrías y también una gran tristeza. Con él cierras un ciclo: en estos diez años has pasado de tu pisito de soltero a tu casa familiar. Nosotros te acompañaremos en la siguiente partida, hasta que te toque enfrentarte al siguiente jefe: la crisis de los 50. Te queremos mucho.";
   var FOTOS = [
     { src: "fotos/familia.jpg",
       descripcion: "Sergio, su mujer y sus dos hijos sentados en el suelo delante de una rana gigante de piedra, junto a un estanque con juncos y palmeras. Sergio, con jersey azul, lleva puesta una mochila portabebés y tiene su bastón blanco delante. El bebé está tumbado bocabajo sobre el césped artificial, sonriendo y dándole la mano a su hermano mayor, que está sentado en el regazo de su madre." },
