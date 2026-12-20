@@ -4,8 +4,12 @@
   /* ====== MENSAJE SECRETO: cámbialo por el tuyo ====== */
   var TITULO = "¡Logro desbloqueado: nivel 40!";
   var MENSAJE = "Feliz cumpleaños, Sergio. Hoy subes al nivel 40, y qué partida llevas: volviste a jugar cuando parecía imposible y has abierto el camino para que otros jugadores ciegos también puedan hacerlo. Esta web es mi regalo, para que todo lo que has construido con Videociegos esté en un solo sitio. Estoy muy orgullosa de ti. Te quiero. ¡A por el siguiente nivel!";
-  var FOTO = "fotos/familia.jpg";
-  var FOTO_DESCRIPCION = "Sergio, su mujer y sus dos hijos sentados en el suelo delante de una rana gigante de piedra, junto a un estanque con juncos y palmeras. Sergio, con jersey azul, lleva puesta una mochila portabebés y tiene su bastón blanco delante. El bebé está tumbado bocabajo sobre el césped artificial, sonriendo y dándole la mano a su hermano mayor, que está sentado en el regazo de su madre.";
+  var FOTOS = [
+    { src: "fotos/familia.jpg",
+      descripcion: "Sergio, su mujer y sus dos hijos sentados en el suelo delante de una rana gigante de piedra, junto a un estanque con juncos y palmeras. Sergio, con jersey azul, lleva puesta una mochila portabebés y tiene su bastón blanco delante. El bebé está tumbado bocabajo sobre el césped artificial, sonriendo y dándole la mano a su hermano mayor, que está sentado en el regazo de su madre." },
+    { src: "fotos/familia-gamer.jpg",
+      descripcion: "Montaje de los cuatro disfrazados de personajes de videojuegos, al atardecer, con las Casas Colgadas de Cuenca iluminadas al fondo. Sergio es Kratos, de God of War: sin camiseta, con la franja roja pintada en la cara y el pecho, armadura de cuero, una piel sobre el hombro y el hacha en la mano, y sonríe. Su mujer es Claire Redfield, de Resident Evil: chaqueta de cuero roja con el logo de Umbrella, guantes sin dedos y una pistola en alto, mirando de reojo. El hijo mayor va de Cloud, de Final Fantasy VII, con una hombrera metálica y la gran espada. El bebé va de pirata, con chaleco bordado y una espadita, y se ríe con la boca abierta." }
+  ];
   /* =================================================== */
 
   var aviso = document.createElement("div");
@@ -13,7 +17,7 @@
   aviso.hidden = true;
   aviso.innerHTML =
     '<p class="logro-icono" aria-hidden="true">🏆</p>' +
-    '<div><p class="logro-titulo"></p><img class="logro-foto" alt=""><p class="logro-texto"></p></div>' +
+    '<div><p class="logro-titulo"></p><div class="logro-fotos"></div><p class="logro-texto"></p></div>' +
     '<button type="button" class="logro-cerrar">Cerrar</button>';
   var anuncio = document.createElement("div");
   anuncio.className = "solo-lector";
@@ -27,12 +31,17 @@
   function desbloquear(desdeBoton) {
     aviso.querySelector(".logro-titulo").textContent = TITULO;
     aviso.querySelector(".logro-texto").textContent = MENSAJE;
-    var foto = aviso.querySelector(".logro-foto");
-    foto.src = FOTO; foto.alt = FOTO_DESCRIPCION;
+    var caja = aviso.querySelector(".logro-fotos");
+    caja.innerHTML = "";
+    FOTOS.forEach(function (f) {
+      var img = document.createElement("img");
+      img.className = "logro-foto"; img.src = f.src; img.alt = f.descripcion;
+      caja.appendChild(img);
+    });
     aviso.hidden = false;
     aviso.classList.remove("entra"); void aviso.offsetWidth; aviso.classList.add("entra");
     anuncio.textContent = "";
-    setTimeout(function () { anuncio.textContent = TITULO + " " + MENSAJE + " Foto: " + FOTO_DESCRIPCION; }, 100);
+    setTimeout(function () { anuncio.textContent = TITULO + " " + MENSAJE + " " + FOTOS.map(function (f, i) { return "Foto " + (i + 1) + ": " + f.descripcion; }).join(" "); }, 100);
     origen = desdeBoton || null;
     if (desdeBoton) cerrar.focus();
   }
