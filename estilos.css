@@ -245,7 +245,7 @@ details.mas p { margin: 0; }
 /* ---------- Buscador y filtros de juegos ---------- */
 .filtros { max-width: 42rem; }
 .filtros h2 { font-size: 1.2rem; margin-bottom: 0.8rem; }
-.filtros > label { display: block; font-weight: 800; margin-bottom: 0.35rem; }
+.filtros > label, #panel-filtros > label { display: block; font-weight: 800; margin-bottom: 0.35rem; }
 .filtros input[type="search"] {
   width: 100%; font: inherit; padding: 0.65rem 0.9rem; border-radius: 10px;
   border: 2px solid var(--borde); background: var(--tarjeta); color: var(--texto);
@@ -295,3 +295,6 @@ details.mas p { margin: 0; }
 .icono-juego { position: absolute; top: 1rem; right: 1rem; width: 48px; height: 48px; image-rendering: pixelated; pointer-events: none; }
 .tarjeta[id] > .boton-desplegar { padding-right: 3.5rem; }
 .icono-premio { width: 32px; height: 32px; image-rendering: pixelated; vertical-align: middle; margin-right: 0.5rem; }
+.boton-filtros { font-size: inherit; font-weight: 900; }
+#panel-filtros { margin-top: 0.8rem; }
+.filtros + .bloque { margin-top: 2rem; }

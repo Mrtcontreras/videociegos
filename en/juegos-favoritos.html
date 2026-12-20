@@ -61,7 +61,8 @@
 <!-- Para añadir un juego, copia un bloque <li>...</li> completo y cambia textos y etiquetas. -->
 <!-- Etiquetas de cada juego: data-modo="original" o "mod"; data-acc con: narrador ad navegacion sonidos audio; data-plat con: ps xbox switch pc movil; data-castellano="si" o "no" -->
 <section aria-labelledby="titulo-filtros" class="bloque filtros" id="filtros-juegos">
-<h2 id="titulo-filtros">Search and filter</h2>
+<h2 id="titulo-filtros"><button aria-controls="panel-filtros" aria-expanded="false" class="boton-desplegar boton-filtros" type="button">Search and filter</button></h2>
+<div hidden="" id="panel-filtros">
 <label for="buscar-juego">Search by name</label>
 <input autocomplete="off" id="buscar-juego" placeholder="For example: Mortal Kombat" type="search"/>
 <fieldset>
@@ -90,6 +91,7 @@
 <legend>Language</legend>
 <label><input name="castellano" type="checkbox" value="si"/> Spanish (Spain) voices</label>
 </fieldset>
+</div>
 <p aria-live="polite" class="resultado-filtros" id="resultado-filtros" role="status"></p>
 </section>
 <section aria-label="List of games" class="bloque">
