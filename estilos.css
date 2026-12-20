@@ -301,3 +301,4 @@ details.mas p { margin: 0; }
 .filtros { border: 2px solid var(--acento); border-radius: 14px; padding: 1.25rem 1.4rem; background: var(--fondo-2); }
 .boton-filtros { display: block; margin-top: 1.1rem; font-size: 1.05rem; font-weight: 800; color: var(--acento); }
 .resultado-filtros:empty { margin: 0; }
+.boton-quitar { margin-top: 1rem; font: inherit; font-weight: 800; color: var(--fondo); background: var(--acento); border: 0; border-radius: 999px; padding: 0.4rem 1rem; cursor: pointer; }

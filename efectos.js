@@ -145,11 +145,28 @@
         li.hidden = !ok;
         if (ok) visibles++;
       });
+      /* Cuántos filtros hay puestos: se ve en el botón aunque estén plegados */
+      var activos = (modo ? 1 : 0) + pedidas.length + plataformas.length + (castellano ? 1 : 0);
+      if (botonFiltros) {
+        botonFiltros.textContent = activos ? (EN ? "Filters (" + activos + " on)" : "Filtros (" + activos + (activos === 1 ? " activo)" : " activos)")) : (EN ? "Filters" : "Filtros");
+      }
+      if (quitar) quitar.hidden = !activos;
+      var aviso = activos && texto ? (EN ? " Remember you also have filters on." : " Recuerda que también tienes filtros puestos.") : "";
       salida.textContent = visibles === juegos.length ? "" :
-        (visibles === 0 ? (EN ? "No games match those filters." : "Ningún juego cumple esos filtros.") :
+        (visibles === 0 ? (EN ? "No games match your search." : "Ningún juego coincide con la búsqueda.") + aviso :
          (visibles === 1 ? (EN ? "1 game found." : "1 juego encontrado.") : visibles + (EN ? " games found." : " juegos encontrados.")));
     };
+    var botonFiltros = panel.querySelector(".boton-filtros");
+    var quitar = document.getElementById("quitar-filtros");
+    if (quitar) quitar.addEventListener("click", function () {
+      panel.querySelectorAll('#panel-filtros input[type="checkbox"]').forEach(function (c) { c.checked = false; });
+      var todos = panel.querySelector('input[name="modo"][value=""]'); if (todos) todos.checked = true;
+      filtrar();
+      if (botonFiltros) botonFiltros.focus();
+    });
     caja.addEventListener("input", filtrar);
+    caja.addEventListener("search", filtrar);
     panel.addEventListener("change", filtrar);
+    filtrar();
   }
 })();
