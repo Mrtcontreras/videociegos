@@ -263,3 +263,14 @@ details.mas p { margin: 0; }
 .tarjeta .etiquetas-juego { margin: 0.35rem 0 0; font-size: 0.85rem; font-weight: 700; color: var(--acento); }
 .ranking > li[hidden] { display: none; }
 .tarjeta .plataformas-juego { margin: 0.2rem 0 0; font-size: 0.85rem; color: var(--suave); }
+
+/* ---------- Aviso si el formulario no se puede enviar ---------- */
+.estado-envio { margin-top: 0.8rem; font-weight: 700; color: var(--acento); min-height: 1.4em; }
+.error-envio { margin-top: 1rem; padding: 1rem 1.1rem; border: 2px solid var(--foco); border-radius: 12px; background: var(--tarjeta); }
+.error-envio[hidden] { display: none; }
+.error-envio p { margin: 0 0 0.8rem; }
+.boton-correo {
+  display: inline-block; font-weight: 800; text-decoration: none;
+  background: var(--acento); color: var(--fondo); border-radius: 10px; padding: 0.6rem 1.1rem;
+}
+.formulario button[disabled] { opacity: 0.6; cursor: wait; }

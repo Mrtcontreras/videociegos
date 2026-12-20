@@ -10,3 +10,11 @@
 ## Efectos
 
 - **Logro secreto:** al teclear ↑ ↑ ↓ ↓ ← → ← → B A (el código Konami), aparece un mensaje y el lector de pantalla lo lee. Para cambiar el mensaje, abre `efectos.js` y edita `MENSAJE` al principio del archivo.
+
+## Formulario de asesoramiento (diciembre 2026)
+
+FormSubmit se cae a menudo. Ahora el formulario se envía en segundo plano y, si el servicio no responde en 15 segundos, ofrece un botón para mandar el mensaje por correo con todo lo escrito.
+
+Para usar Web3Forms, que es más fiable:
+1. Entra en https://web3forms.com, escribe videociegos@gmail.com y pide la clave (Access Key). Llega por correo.
+2. En `asesoramiento.html`, busca `data-web3forms=""` y pega la clave entre las comillas.

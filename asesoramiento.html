@@ -64,11 +64,14 @@
       <section class="bloque" aria-labelledby="titulo-form">
         <h2 id="titulo-form">Déjanos tus datos</h2>
         <!--
-          El formulario envía los mensajes a videociegos@gmail.com a través de FormSubmit (formsubmit.co), gratis y sin registro.
-          IMPORTANTE: la primera vez que alguien lo envíe, llegará a videociegos@gmail.com un correo de FormSubmit para activarlo.
-          Hay que pulsar el botón de ese correo. Desde entonces, cada mensaje llegará directamente a esa bandeja.
+          Cómo se envían los mensajes:
+          - Si en el formulario hay una clave de Web3Forms (data-web3forms="..."), se usa Web3Forms, que es más fiable.
+            La clave se pide gratis en https://web3forms.com con el correo videociegos@gmail.com y se pega entre las comillas.
+          - Si no, se usa FormSubmit (formsubmit.co), que a veces se cae.
+          - Si el servicio no responde en 15 segundos, aparece un aviso con un botón para enviar el mensaje por correo,
+            con todo lo escrito ya copiado. Así no se pierde ninguna consulta.
         -->
-        <form class="formulario" action="https://formsubmit.co/videociegos@gmail.com" method="POST">
+        <form class="formulario" id="form-asesoramiento" action="https://formsubmit.co/videociegos@gmail.com" method="POST" data-web3forms="">
           <input type="hidden" name="_subject" value="Nueva consulta de asesoramiento desde la web de Videociegos">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_captcha" value="false">
@@ -100,10 +103,75 @@
             <label for="mensaje">Cuéntanos qué necesitas <span aria-hidden="true">*</span></label>
             <textarea id="mensaje" name="Mensaje" rows="6" required></textarea>
           </div>
-          <button type="submit">Enviar mensaje</button>
+          <button type="submit" id="boton-enviar">Enviar mensaje</button>
+          <div id="estado-envio" class="estado-envio" role="status" aria-live="polite"></div>
+          <div id="error-envio" class="error-envio" role="alert" hidden>
+            <p><strong>No hemos podido enviar el mensaje.</strong> El servicio de envío no responde ahora mismo. Lo que has escrito no se ha perdido: pulsa el botón y se abrirá tu correo con el mensaje ya preparado para enviárnoslo.</p>
+            <a id="enviar-por-correo" class="boton-correo" href="mailto:videociegos@gmail.com">Enviar por correo</a>
+          </div>
         </form>
         <script>
-          document.getElementById("siguiente").value = new URL("gracias.html", location.href).href;
+          (function () {
+            var form = document.getElementById("form-asesoramiento");
+            var gracias = new URL("gracias.html", location.href).href;
+            document.getElementById("siguiente").value = gracias;
+            var boton = document.getElementById("boton-enviar");
+            var estado = document.getElementById("estado-envio");
+            var error = document.getElementById("error-envio");
+            var correo = document.getElementById("enviar-por-correo");
+            var valor = function (id) { return document.getElementById(id).value.trim(); };
+
+            form.addEventListener("submit", function (e) {
+              e.preventDefault();
+              if (document.getElementById("honey").value) return; /* robot */
+              error.hidden = true;
+              boton.disabled = true;
+              estado.textContent = "Enviando…";
+
+              var datos = {
+                Nombre: valor("nombre"), email: valor("email"),
+                "Estudio o empresa": valor("estudio"), "Juego o proyecto": valor("juego"),
+                Mensaje: valor("mensaje")
+              };
+              var asunto = "Nueva consulta de asesoramiento desde la web de Videociegos";
+              var clave = form.getAttribute("data-web3forms");
+              var url, cuerpo;
+              if (clave) {
+                url = "https://api.web3forms.com/submit";
+                cuerpo = Object.assign({ access_key: clave, subject: asunto, from_name: "Web de Videociegos" }, datos);
+              } else {
+                url = "https://formsubmit.co/ajax/videociegos@gmail.com";
+                cuerpo = Object.assign({ _subject: asunto, _template: "table", _captcha: "false" }, datos);
+              }
+
+              var control = new AbortController();
+              var reloj = setTimeout(function () { control.abort(); }, 15000);
+              fetch(url, {
+                method: "POST",
+                headers: { "Content-Type": "application/json", "Accept": "application/json" },
+                body: JSON.stringify(cuerpo),
+                signal: control.signal
+              }).then(function (r) {
+                return r.json().catch(function () { return {}; }).then(function (j) {
+                  if (!r.ok || j.success === false || j.success === "false") throw new Error("fallo");
+                });
+              }).then(function () {
+                clearTimeout(reloj);
+                location.href = gracias;
+              }).catch(function () {
+                clearTimeout(reloj);
+                var texto = "Nombre: " + datos.Nombre + "\nCorreo: " + datos.email +
+                  "\nEstudio o empresa: " + datos["Estudio o empresa"] +
+                  "\nJuego o proyecto: " + datos["Juego o proyecto"] + "\n\n" + datos.Mensaje;
+                correo.href = "mailto:videociegos@gmail.com?subject=" + encodeURIComponent(asunto) +
+                  "&body=" + encodeURIComponent(texto);
+                estado.textContent = "";
+                error.hidden = false;
+                boton.disabled = false;
+                correo.focus();
+              });
+            });
+          })();
         </script>
 
         <p class="alternativa">¿Prefieres escribirnos directamente? Nuestro correo es <a href="mailto:videociegos@gmail.com">videociegos@gmail.com</a>.</p>
