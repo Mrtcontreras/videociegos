@@ -385,18 +385,18 @@ I['final-fantasy-v']="""
 ............"""
 I['final-fantasy-vi']=I['final-fantasy-v'].replace('C','G').replace('B','g').replace('b','g')
 I['hearthstone']="""
-............
-..WWWWWW....
-.WWWWWWWW...
-.NYYYYYYN...
-.NYYYYYYNNN.
-.NYYYYYYN.N.
-.NYYYYYYN.N.
-.NYYYYYYN.N.
-.NYYYYYYNNN.
-.NYYYYYYN...
-.nnnnnnnn...
-............"""
+yyyyyyyyyyy.
+yWWWWWWWWWy.
+yWWWWWWWWWy.
+yWWRRWRRWWy.
+yWRRRRRRRWy.
+yWRRRRRRRWy.
+yWWRRRRRWWy.
+yWWWRRRWWWy.
+yWWWWRWWWWy.
+yWWWWWWWWWy.
+yWWWWWWWWWy.
+yyyyyyyyyyy."""
 for k,g in I.items():
     rows=[r for r in g.strip('\n').split('\n')]
     rows=[(r+'.'*12)[:12] for r in rows][:12]
