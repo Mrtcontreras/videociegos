@@ -295,6 +295,9 @@ details.mas p { margin: 0; }
 .icono-juego { position: absolute; top: 1rem; right: 1rem; width: 48px; height: 48px; image-rendering: pixelated; pointer-events: none; }
 .tarjeta[id] > .boton-desplegar { padding-right: 3.5rem; }
 .icono-premio { width: 32px; height: 32px; image-rendering: pixelated; vertical-align: middle; margin-right: 0.5rem; }
-.boton-filtros { font-size: inherit; font-weight: 900; }
 #panel-filtros { margin-top: 0.8rem; }
 .filtros + .bloque { margin-top: 2rem; }
+/* Recuadro de buscar y filtrar */
+.filtros { border: 2px solid var(--acento); border-radius: 14px; padding: 1.25rem 1.4rem; background: var(--fondo-2); }
+.boton-filtros { display: block; margin-top: 1.1rem; font-size: 1.05rem; font-weight: 800; color: var(--acento); }
+.resultado-filtros:empty { margin: 0; }

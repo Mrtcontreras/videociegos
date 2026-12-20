@@ -61,10 +61,11 @@
       <!-- Para añadir un juego, copia un bloque <li>...</li> completo y cambia textos y etiquetas. -->
       <!-- Etiquetas de cada juego: data-modo="original" o "mod"; data-acc con: narrador ad navegacion sonidos audio; data-plat con: ps xbox switch pc movil; data-castellano="si" o "no" -->
       <section class="bloque filtros" id="filtros-juegos" aria-labelledby="titulo-filtros">
-        <h2 id="titulo-filtros"><button type="button" class="boton-desplegar boton-filtros" aria-expanded="false" aria-controls="panel-filtros">Buscar y filtrar</button></h2>
-        <div id="panel-filtros" hidden>
+        <h2 id="titulo-filtros">Buscar y filtrar</h2>
         <label for="buscar-juego">Buscar por nombre</label>
         <input type="search" id="buscar-juego" autocomplete="off" placeholder="Por ejemplo: Mortal Kombat">
+        <button type="button" class="boton-desplegar boton-filtros" aria-expanded="false" aria-controls="panel-filtros">Filtros</button>
+        <div id="panel-filtros" hidden>
         <fieldset>
           <legend>Cómo se juega</legend>
           <label><input type="radio" name="modo" value="" checked> Todos</label>
