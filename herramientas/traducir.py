@@ -49,6 +49,11 @@ for p in PAGINAS:
             if tag.name == 'link' and tag.get('rel') and 'alternate' in tag['rel']: continue
             if v and es_recurso(v): tag[a] = '../' + v
             elif v and v.startswith('top10.html'): tag[a] = v.replace('top10.html','juegos-favoritos.html')
+    for tag in soup.find_all(True):
+        if tag.name not in ('html','head','title','meta') and tag.get_text(strip=True) == 'Videociegos' and not tag.find(True):
+            tag['lang'] = 'es'
+        if tag.name == 'img' and tag.get('alt') == 'Videociegos':
+            tag['lang'] = 'es'
     sel = soup.find('a', class_='cambio-idioma')
     if sel:
         sel['href'] = '../' + p; sel['lang'] = 'es'; sel['hreflang'] = 'es'; sel.string = 'Español'; sel['aria-label'] = 'Cambiar idioma a español'

@@ -192,14 +192,14 @@
     var pantalla = document.createElement("div");
     pantalla.className = "pantalla-cuenta";
     pantalla.innerHTML = '<img src="' + BASE_WEB + 'logo.png" alt="" width="160" height="160">' +
-      '<h1>Videociegos</h1>' +
+      '<h1 lang="es">Videociegos</h1>' +
       '<p class="pantalla-sub">' + (EN ? "Coming very soon…" : "Muy pronto…") + '</p>' +
       '<p class="pantalla-reloj" role="timer"></p>';
     var idioma = document.querySelector(".cambio-idioma");
     if (idioma) {
       var copia = idioma.cloneNode(true);
       copia.classList.add("idioma-pantalla");
-      pantalla.insertBefore(copia, pantalla.firstChild);
+      pantalla.appendChild(copia);
     }
     document.body.appendChild(pantalla);
     var relojP = pantalla.querySelector(".pantalla-reloj");
