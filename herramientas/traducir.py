@@ -1,6 +1,3 @@
-"""Genera la versión en inglés de la web (carpeta en/) a partir de las páginas en español
-y de las traducciones de herramientas/en.json. Uso: python3 herramientas/traducir.py
-Los textos que no están en en.json (por ejemplo, titulares de prensa) se quedan en español."""
 import json, re, os
 from bs4 import BeautifulSoup, Comment
 
@@ -33,7 +30,6 @@ for p in PAGINAS:
         r = tr(str(t))
         if r is not None: t.replace_with(r)
         elif ES.search(str(t)) and t.parent.name not in ('html','head','title','body','main','section','div','ul','ol'):
-            # Texto que se queda en español (titulares de prensa): se marca para que el lector lo lea con voz española
             t.parent['lang'] = 'es'
     for tag in soup.find_all(True):
         for a in ATTRS:
@@ -53,7 +49,6 @@ for p in PAGINAS:
             if tag.name == 'link' and tag.get('rel') and 'alternate' in tag['rel']: continue
             if v and es_recurso(v): tag[a] = '../' + v
             elif v and v.startswith('top10.html'): tag[a] = v.replace('top10.html','juegos-favoritos.html')
-    # selector de idioma
     sel = soup.find('a', class_='cambio-idioma')
     if sel:
         sel['href'] = '../' + p; sel['lang'] = 'es'; sel['hreflang'] = 'es'; sel.string = 'Español'

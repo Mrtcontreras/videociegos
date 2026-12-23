@@ -3,7 +3,6 @@ import os
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 EN=json.load(open(R+'herramientas/en.json',encoding='utf-8'))
 def add(es,en): EN[' '.join(es.split())]=en
-# segmentos: str par (es,en) o ('a',href,es,en)
 def seg(parts):
     out=''
     for s in parts:

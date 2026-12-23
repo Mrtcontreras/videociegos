@@ -67,14 +67,6 @@
 
       <section class="bloque" aria-labelledby="titulo-form">
         <h2 id="titulo-form">Déjanos tus datos</h2>
-        <!--
-          Cómo se envían los mensajes:
-          - Si en el formulario hay una clave de Web3Forms (data-web3forms="..."), se usa Web3Forms, que es más fiable.
-            La clave se pide gratis en https://web3forms.com con el correo videociegos@gmail.com y se pega entre las comillas.
-          - Si no, se usa FormSubmit (formsubmit.co), que a veces se cae.
-          - Si el servicio no responde en 15 segundos, aparece un aviso con un botón para enviar el mensaje por correo,
-            con todo lo escrito ya copiado. Así no se pierde ninguna consulta.
-        -->
         <form class="formulario" id="form-asesoramiento" action="https://formsubmit.co/videociegos@gmail.com" method="POST" data-web3forms="abd5f6f6-a1cf-4dcf-9ea6-16949bef1fdb">
           <input type="hidden" name="_subject" value="Nueva consulta de asesoramiento desde la web de Videociegos">
           <input type="hidden" name="_template" value="table">
@@ -127,8 +119,7 @@
 
             form.addEventListener("submit", function (e) {
               e.preventDefault();
-              if (document.getElementById("honey").value) return; /* robot */
-              error.hidden = true;
+              if (document.getElementById("honey").value) return;               error.hidden = true;
               boton.disabled = true;
               estado.textContent = "Enviando…";
 

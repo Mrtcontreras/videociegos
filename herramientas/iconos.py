@@ -1,4 +1,3 @@
-"""Genera los iconos de pixel art de Juegos favoritos (iconos/*.svg). Dibujos originales, 12x12."""
 import os
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAL={'W':'#f2f0f7','G':'#3ee0a0','g':'#1f8a5e','R':'#e04848','r':'#9c2a2a','O':'#f08a24','Y':'#ffd166','y':'#c9962e',

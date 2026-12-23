@@ -1,9 +1,6 @@
-/* Efectos de Videociegos: logro secreto con el código Konami
-   (↑ ↑ ↓ ↓ ← → ← → B A). */
 (function () {
   var EN = (document.documentElement.lang || "").indexOf("en") === 0;
   var BASE_WEB = document.currentScript ? new URL(".", document.currentScript.src).href : "";
-  /* ====== MENSAJE SECRETO: cámbialo por el tuyo ====== */
   var TITULO = "¡Logro desbloqueado: nivel 40!";
   var MENSAJE = "¡Muchas felicidades, Sergio! Hoy llegas al nivel 40 y empiezas una nueva década. Este año te ha traído muchas alegrías y también una gran tristeza. Con él cierras un ciclo: en estos diez años has pasado de tu pisito de soltero a tu casa familiar. Nosotros te acompañaremos en la siguiente partida, hasta que te toque enfrentarte al siguiente jefe: la crisis de los 50. Te queremos mucho.";
   var FOTOS = [
@@ -12,7 +9,6 @@
     { src: "fotos/familia-gamer.jpg",
       descripcion: "Montaje de los cuatro disfrazados de personajes de videojuegos, al atardecer, con las Casas Colgadas de Cuenca iluminadas al fondo. Sergio es Kratos, de God of War: la franja roja pintada en la cara, armadura de cuero, una gran piel sobre los hombros y el hacha en la mano, y sonríe. Su mujer es Lara Croft, de Tomb Raider: camiseta de tirantes verde, trenza, un colgante de piedra verde y un arco con flechas a la espalda, mirando a lo lejos. El hijo mayor va de Cloud, de Final Fantasy VII, con el pelo rubio de punta, una hombrera metálica y la gran espada. El bebé va de pirata, con chaleco bordado y una espadita, y se ríe con la boca abierta." }
   ];
-  /* =================================================== */
 
   var aviso = document.createElement("div");
   aviso.className = "logro";
@@ -66,7 +62,6 @@
   });
 
 
-  /* Botón «Jugador 1»: despliega la foto de Sergio */
   document.querySelectorAll(".boton-jugador, .boton-desplegar").forEach(function (b) {
     var objetivo = document.getElementById(b.getAttribute("aria-controls"));
     if (!objetivo) return;
@@ -75,7 +70,6 @@
       b.setAttribute("aria-expanded", String(!abierto));
       objetivo.hidden = abierto;
     });
-    /* También se despliega al pulsar en cualquier parte de la ficha */
     var ficha = b.closest(".tarjeta");
     if (ficha) {
       ficha.classList.add("ficha-desplegable");
@@ -87,7 +81,6 @@
     }
   });
 
-  /* Listas largas: se ven las 4 primeras y un botón «Seguir leyendo» */
   var VISIBLES = 4;
   document.querySelectorAll("ul.tarjetas").forEach(function (lista) {
     var items = Array.prototype.slice.call(lista.children);
@@ -109,7 +102,6 @@
     });
   });
 
-  /* Si se llega con un enlace a una ficha (juegos-favoritos.html#juego o #sergio), se despliega sola */
   var abrirDestino = function () {
     if (location.hash.length < 2) return;
     var destino = document.getElementById(decodeURIComponent(location.hash.slice(1)));
@@ -124,7 +116,6 @@
   abrirDestino();
   window.addEventListener("hashchange", abrirDestino);
 
-  /* Buscador y filtros de Juegos favoritos */
   var panel = document.getElementById("filtros-juegos");
   if (panel) {
     var juegos = Array.prototype.slice.call(document.querySelectorAll(".ranking > li"));
@@ -150,7 +141,6 @@
         li.hidden = !ok;
         if (ok) visibles++;
       });
-      /* Cuántos filtros hay puestos: se ve en el botón aunque estén plegados */
       var activos = (modo ? 1 : 0) + pedidas.length + plataformas.length + (castellano ? 1 : 0);
       if (botonFiltros) {
         botonFiltros.textContent = activos ? (EN ? "Filters (" + activos + " on)" : "Filtros (" + activos + (activos === 1 ? " activo)" : " activos)")) : (EN ? "Filters" : "Filtros");
