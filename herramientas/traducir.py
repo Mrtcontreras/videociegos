@@ -51,7 +51,7 @@ for p in PAGINAS:
             elif v and v.startswith('top10.html'): tag[a] = v.replace('top10.html','juegos-favoritos.html')
     sel = soup.find('a', class_='cambio-idioma')
     if sel:
-        sel['href'] = '../' + p; sel['lang'] = 'es'; sel['hreflang'] = 'es'; sel.string = 'Español'
+        sel['href'] = '../' + p; sel['lang'] = 'es'; sel['hreflang'] = 'es'; sel.string = 'Español'; sel['aria-label'] = 'Cambiar idioma a español'
     out = str(soup)
     if p == 'asesoramiento.html':
         for a, b in [('"Enviando…"','"Sending…"'), ('"Nombre: "','"Name: "'), ('"\\nCorreo: "','"\\nEmail: "'),
