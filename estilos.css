@@ -277,3 +277,4 @@ details.mas p { margin: 0; }
 .boton-quitar { margin-top: 1rem; font: inherit; font-weight: 800; color: var(--fondo); background: var(--acento); border: 0; border-radius: 999px; padding: 0.4rem 1rem; cursor: pointer; }
 .novedades h3 { font-size: 1.1rem; color: var(--acento); margin: 0 0 0.6rem; }
 .novedades li { margin-bottom: 0.6rem; }
+.cuenta-atras { margin-top: 1rem; padding: 0.9rem 1.1rem; border: 2px solid var(--acento); border-radius: 14px; font-weight: 800; font-size: 1.15rem; color: var(--acento); font-variant-numeric: tabular-nums; }

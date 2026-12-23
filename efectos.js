@@ -164,4 +164,26 @@
     panel.addEventListener("change", filtrar);
     filtrar();
   }
+
+  var cuenta = document.getElementById("cuenta-atras");
+  if (cuenta) {
+    var inicio = Date.parse(cuenta.getAttribute("data-desde"));
+    var fin = Date.parse(cuenta.getAttribute("data-hasta"));
+    var dos = function (n) { return (n < 10 ? "0" : "") + n; };
+    var pintar = function () {
+      var ahora = Date.now();
+      if (ahora >= fin) { cuenta.hidden = true; clearInterval(reloj); return; }
+      cuenta.hidden = false;
+      if (ahora >= inicio) {
+        cuenta.textContent = EN ? "🎂 Today is Sergio’s birthday. Happy 40th!" : "🎂 ¡Hoy es el cumpleaños de Sergio! ¡Felices 40!";
+        return;
+      }
+      var t = Math.floor((inicio - ahora) / 1000);
+      var d = Math.floor(t / 86400), h = Math.floor(t % 86400 / 3600), m = Math.floor(t % 3600 / 60), sg = t % 60;
+      var partes = (d ? d + (EN ? " d " : " d ") : "") + h + " h " + dos(m) + " min " + dos(sg) + " s";
+      cuenta.textContent = EN ? "Countdown to Sergio’s birthday: " + partes : "Cuenta atrás para el cumpleaños de Sergio: " + partes;
+    };
+    var reloj = setInterval(pintar, 1000);
+    pintar();
+  }
 })();
