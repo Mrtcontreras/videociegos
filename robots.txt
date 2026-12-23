@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mrtcontreras.github.io/videociegos/sitemap.xml
+Sitemap: https://videociegos.com/sitemap.xml
