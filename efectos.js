@@ -186,4 +186,33 @@
     var reloj = setInterval(pintar, 1000);
     pintar();
   }
+
+  if (document.documentElement.classList.contains("antes")) {
+    var apertura = Date.UTC(2026, 11, 23, 23);
+    var pantalla = document.createElement("div");
+    pantalla.className = "pantalla-cuenta";
+    pantalla.innerHTML = '<img src="' + BASE_WEB + 'logo.png" alt="" width="160" height="160">' +
+      '<h1>Videociegos</h1>' +
+      '<p class="pantalla-sub">' + (EN ? "Coming very soon…" : "Muy pronto…") + '</p>' +
+      '<p class="pantalla-reloj" role="timer"></p>';
+    document.body.appendChild(pantalla);
+    var relojP = pantalla.querySelector(".pantalla-reloj");
+    var cero = function (n) { return (n < 10 ? "0" : "") + n; };
+    var tic = function () {
+      var t = Math.ceil((apertura - Date.now()) / 1000);
+      if (t <= 0) {
+        clearInterval(intervalo);
+        pantalla.remove();
+        document.documentElement.classList.remove("antes");
+        var h1 = document.querySelector("main h1, h1");
+        if (h1) { h1.setAttribute("tabindex", "-1"); h1.focus(); }
+        return;
+      }
+      var h = Math.floor(t / 3600), m = Math.floor(t % 3600 / 60), sg = t % 60;
+      relojP.textContent = h + ":" + cero(m) + ":" + cero(sg);
+      relojP.setAttribute("aria-label", (EN ? "Opens in " : "Faltan ") + h + " h " + m + " min");
+    };
+    var intervalo = setInterval(tic, 1000);
+    tic();
+  }
 })();
