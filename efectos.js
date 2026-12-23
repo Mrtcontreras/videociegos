@@ -109,15 +109,20 @@
     });
   });
 
-  /* Si se llega con un enlace a una ficha (juegos-favoritos.html#juego), se despliega sola */
-  if (location.hash.length > 1) {
+  /* Si se llega con un enlace a una ficha (juegos-favoritos.html#juego o #sergio), se despliega sola */
+  var abrirDestino = function () {
+    if (location.hash.length < 2) return;
     var destino = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     var b2 = destino && destino.querySelector(".boton-desplegar, .boton-jugador");
-    if (b2 && b2.getAttribute("aria-expanded") === "false") {
-      b2.click();
-      setTimeout(function () { destino.scrollIntoView(); b2.focus(); }, 50);
-    }
-  }
+    if (!b2) return;
+    if (b2.getAttribute("aria-expanded") === "false") b2.click();
+    setTimeout(function () {
+      destino.scrollIntoView({ block: "start" });
+      b2.focus({ preventScroll: true });
+    }, 50);
+  };
+  abrirDestino();
+  window.addEventListener("hashchange", abrirDestino);
 
   /* Buscador y filtros de Juegos favoritos */
   var panel = document.getElementById("filtros-juegos");
