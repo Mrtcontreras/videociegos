@@ -195,6 +195,12 @@
       '<h1>Videociegos</h1>' +
       '<p class="pantalla-sub">' + (EN ? "Coming very soon…" : "Muy pronto…") + '</p>' +
       '<p class="pantalla-reloj" role="timer"></p>';
+    var idioma = document.querySelector(".cambio-idioma");
+    if (idioma) {
+      var copia = idioma.cloneNode(true);
+      copia.classList.add("idioma-pantalla");
+      pantalla.insertBefore(copia, pantalla.firstChild);
+    }
     document.body.appendChild(pantalla);
     var relojP = pantalla.querySelector(".pantalla-reloj");
     var cero = function (n) { return (n < 10 ? "0" : "") + n; };

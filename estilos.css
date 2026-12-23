@@ -284,3 +284,5 @@ html.antes body > :not(.pantalla-cuenta) { display: none !important; }
 .pantalla-cuenta h1 { margin: 0.5rem 0 0; }
 .pantalla-sub { margin: 0; font-size: 1.2rem; }
 .pantalla-reloj { margin: 1rem 0 0; font-size: clamp(2.8rem, 14vw, 5rem); font-weight: 900; color: var(--acento); font-variant-numeric: tabular-nums; letter-spacing: 0.04em; }
+.pantalla-cuenta { position: relative; }
+.idioma-pantalla { position: absolute; top: 1.2rem; right: 1.2rem; margin: 0; }
