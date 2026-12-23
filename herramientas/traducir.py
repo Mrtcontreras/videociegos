@@ -27,10 +27,14 @@ for p in PAGINAS:
     html = open(os.path.join(RAIZ,p), encoding='utf-8').read()
     soup = BeautifulSoup(html, 'html.parser')
     soup.html['lang'] = 'en'
+    ES = re.compile(r'[áéíóúñ¿¡]|\b(de|la|el|que|los|las|para|con|del|una|y)\b', re.I)
     for t in soup.find_all(string=True):
         if isinstance(t, Comment) or t.parent.name in ('script','style'): continue
         r = tr(str(t))
         if r is not None: t.replace_with(r)
+        elif ES.search(str(t)) and t.parent.name not in ('html','head','title','body','main','section','div','ul','ol'):
+            # Texto que se queda en español (titulares de prensa): se marca para que el lector lo lea con voz española
+            t.parent['lang'] = 'es'
     for tag in soup.find_all(True):
         for a in ATTRS:
             if tag.has_attr(a):
