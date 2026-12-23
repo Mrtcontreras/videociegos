@@ -26,8 +26,8 @@
   <link rel="icon" type="image/png" sizes="32x32" href="icono-32.png">
   <link rel="icon" type="image/png" sizes="512x512" href="icono.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="estilos.css?v=2">
-  <script src="efectos.js?v=2" defer></script>
+  <link rel="stylesheet" href="estilos.css?v=3">
+  <script src="efectos.js?v=3" defer></script>
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -96,11 +96,12 @@
         </div>
         <p id="resultado-filtros" class="resultado-filtros" role="status" aria-live="polite"></p>
       </section>
-      <section class="bloque" aria-label="Lista de juegos">
+      <section class="bloque" aria-labelledby="titulo-lista">
+        <h2 id="titulo-lista" class="solo-lector">Lista de juegos</h2>
         <ul class="ranking" role="list">
           <li class="tarjeta" id="the-last-of-us-2" data-modo="original" data-acc="narrador navegacion sonidos" data-plat="ps pc" data-castellano="si">
             <img class="icono-juego" src="iconos/the-last-of-us-2.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-the-last-of-us-2">The Last of Us Parte II</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-the-last-of-us-2">The Last of Us Parte II</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Ayuda a la navegación · Sonidos de ayuda · Voces en castellano</p>
             <p class="plataformas-juego">PlayStation · PC</p>
             <p>El juego que lo cambió todo: el primer gran juego que se puede terminar sin ver de principio a fin. Su versión Remastered ganó el VideocieGOTY 2024.</p>
@@ -120,7 +121,7 @@
           </li>
           <li class="tarjeta" id="the-last-of-us-1" data-modo="original" data-acc="narrador ad navegacion sonidos" data-plat="ps pc" data-castellano="si">
             <img class="icono-juego" src="iconos/the-last-of-us-1.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-the-last-of-us-1">The Last of Us Parte I</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-the-last-of-us-1">The Last of Us Parte I</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Audiodescripción · Ayuda a la navegación · Sonidos de ayuda · Voces en castellano</p>
             <p class="plataformas-juego">PlayStation · PC</p>
             <p>Premio VideocieGOTY al juego más accesible de 2022.</p>
@@ -137,7 +138,7 @@
           </li>
           <li class="tarjeta" id="mortal-kombat-1" data-modo="original" data-acc="narrador ad navegacion sonidos" data-plat="ps xbox pc" data-castellano="si">
             <img class="icono-juego" src="iconos/mortal-kombat-1.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-mortal-kombat-1">Mortal Kombat 1</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-mortal-kombat-1">Mortal Kombat 1</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Audiodescripción · Ayuda a la navegación · Sonidos de ayuda · Voces en castellano</p>
             <p class="plataformas-juego">PlayStation · Xbox · PC</p>
             <p>Premio VideocieGOTY al juego más accesible de 2023.</p>
@@ -155,7 +156,7 @@
           </li>
           <li class="tarjeta" id="as-dusk-falls" data-modo="original" data-acc="narrador ad" data-plat="ps xbox pc" data-castellano="si">
             <img class="icono-juego" src="iconos/as-dusk-falls.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-as-dusk-falls">As Dusk Falls</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-as-dusk-falls">As Dusk Falls</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Audiodescripción · Voces en castellano</p>
             <p class="plataformas-juego">PlayStation · Xbox · PC</p>
             <p>Premio VideocieGOTY 2022 al mejor juego para empezar a jugar sin ver.</p>
@@ -173,7 +174,7 @@
           </li>
           <li class="tarjeta" id="forza-motorsport" data-modo="original" data-acc="narrador navegacion sonidos" data-plat="xbox pc" data-castellano="no">
             <img class="icono-juego" src="iconos/forza-motorsport.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-forza-motorsport">Forza Motorsport</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-forza-motorsport">Forza Motorsport</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Ayuda a la navegación · Sonidos de ayuda</p>
             <p class="plataformas-juego">Xbox · PC</p>
             <p>Premiado en el Festival de Videojuegos Inclusivos 2023: conducir sin ver es posible.</p>
@@ -191,7 +192,7 @@
           </li>
           <li class="tarjeta" id="brok-the-investigator" data-modo="original" data-acc="narrador ad sonidos" data-plat="ps xbox switch pc" data-castellano="no">
             <img class="icono-juego" src="iconos/brok-the-investigator.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-brok-the-investigator">Brok the Investigator</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-brok-the-investigator">Brok the Investigator</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Audiodescripción · Sonidos de ayuda</p>
             <p class="plataformas-juego">PlayStation · Xbox · Switch · PC</p>
             <p>Premio «Elige tu propia videoaventura inclusiva» 2023 al mejor juego narrativo para empezar.</p>
@@ -210,7 +211,7 @@
           </li>
           <li class="tarjeta" id="god-of-war-ragnarok" data-modo="original" data-acc="narrador ad navegacion sonidos" data-plat="ps pc" data-castellano="si">
             <img class="icono-juego" src="iconos/god-of-war-ragnarok.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-god-of-war-ragnarok">God of War Ragnarök</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-god-of-war-ragnarok">God of War Ragnarök</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Audiodescripción · Ayuda a la navegación · Sonidos de ayuda · Voces en castellano</p>
             <p class="plataformas-juego">PlayStation · PC</p>
             <p>Acción en grandes escenarios 3D que también se puede jugar a ciegas.</p>
@@ -235,7 +236,7 @@
           </li>
           <li class="tarjeta" id="mortal-kombat-11" data-modo="original" data-acc="narrador sonidos" data-plat="ps xbox switch pc" data-castellano="no">
             <img class="icono-juego" src="iconos/mortal-kombat-11.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-mortal-kombat-11">Mortal Kombat 11</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-mortal-kombat-11">Mortal Kombat 11</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Sonidos de ayuda</p>
             <p class="plataformas-juego">PlayStation · Xbox · Switch · PC</p>
             <p>Pese a sus años, sigue siendo de lo más accesible en juegos de lucha.</p>
@@ -252,7 +253,7 @@
           </li>
           <li class="tarjeta" id="street-fighter-6" data-modo="original" data-acc="sonidos" data-plat="ps xbox switch pc" data-castellano="no">
             <img class="icono-juego" src="iconos/street-fighter-6.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-street-fighter-6">Street Fighter 6</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-street-fighter-6">Street Fighter 6</button></h3>
             <p class="etiquetas-juego">Original del juego · Sonidos de ayuda</p>
             <p class="plataformas-juego">PlayStation · Xbox · Switch 2 · PC</p>
             <p>El gran rival de Mortal Kombat en accesibilidad para jugadores con discapacidad visual.</p>
@@ -270,7 +271,7 @@
           </li>
           <li class="tarjeta" id="stray-gods" data-modo="original" data-acc="ad" data-plat="ps xbox switch pc" data-castellano="no">
             <img class="icono-juego" src="iconos/stray-gods.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-stray-gods">Stray Gods</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-stray-gods">Stray Gods</button></h3>
             <p class="etiquetas-juego">Original del juego · Audiodescripción</p>
             <p class="plataformas-juego">PlayStation · Xbox · Switch · PC</p>
             <p>Finalista del premio «Elige tu propia videoaventura inclusiva» 2023.</p>
@@ -288,7 +289,7 @@
           </li>
           <li class="tarjeta" id="slay-the-princess" data-modo="original" data-acc="narrador" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/slay-the-princess.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-slay-the-princess">Slay the Princess: The Pristine Cut</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-slay-the-princess">Slay the Princess: The Pristine Cut</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador</p>
             <p class="plataformas-juego">PC</p>
             <p>Premio Videoaventura Inclusiva 2024 al mejor juego narrativo para empezar.</p>
@@ -306,7 +307,7 @@
           </li>
           <li class="tarjeta" id="evidence-111" data-modo="original" data-acc="audio" data-plat="movil" data-castellano="no">
             <img class="icono-juego" src="iconos/evidence-111.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-evidence-111">Evidence 111</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-evidence-111">Evidence 111</button></h3>
             <p class="etiquetas-juego">Original del juego · Solo sonido</p>
             <p class="plataformas-juego">Móvil</p>
             <p>Un audiojuego sin gráficos para amantes del misterio y los audiolibros.</p>
@@ -324,7 +325,7 @@
           </li>
           <li class="tarjeta" id="coloratura" data-modo="original" data-acc="sonidos" data-plat="ps pc" data-castellano="si">
             <img class="icono-juego" src="iconos/coloratura.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-coloratura">Coloratura</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-coloratura">Coloratura</button></h3>
             <p class="etiquetas-juego">Original del juego · Sonidos de ayuda · Voces en castellano</p>
             <p class="plataformas-juego">PlayStation · PC</p>
             <p>Aventura musical en la que Videociegos ha participado.</p>
@@ -342,7 +343,7 @@
           </li>
           <li class="tarjeta" id="dark-atlas-infernum" data-modo="original" data-acc="narrador ad navegacion" data-plat="ps xbox pc" data-castellano="si">
             <img class="icono-juego" src="iconos/dark-atlas-infernum.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-dark-atlas-infernum">Dark Atlas: Infernum</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-dark-atlas-infernum">Dark Atlas: Infernum</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Audiodescripción · Ayuda a la navegación · Voces en castellano</p>
             <p class="plataformas-juego">PlayStation · Xbox · PC</p>
             <p>Survival horror con la accesibilidad asesorada por Videociegos.</p>
@@ -360,7 +361,7 @@
           </li>
           <li class="tarjeta" id="marvels-wolverine" data-modo="original" data-acc="narrador ad navegacion sonidos" data-plat="ps" data-castellano="si">
             <img class="icono-juego" src="iconos/marvels-wolverine.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-marvels-wolverine">Marvel's Wolverine</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-marvels-wolverine">Marvel's Wolverine</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Audiodescripción · Ayuda a la navegación · Sonidos de ayuda · Voces en castellano</p>
             <p class="plataformas-juego">PlayStation</p>
             <p>Lo nuevo de Insomniac, con más de cien opciones de accesibilidad.</p>
@@ -380,7 +381,7 @@
           </li>
           <li class="tarjeta" id="diablo-iv" data-modo="original" data-acc="narrador navegacion sonidos" data-plat="ps xbox pc" data-castellano="si">
             <img class="icono-juego" src="iconos/diablo-iv.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-diablo-iv">Diablo IV</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-diablo-iv">Diablo IV</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Ayuda a la navegación · Sonidos de ayuda · Voces en castellano</p>
             <p class="plataformas-juego">PlayStation · Xbox · PC</p>
             <p>Acción y rol a lo bestia que ya se puede terminar sin ver.</p>
@@ -398,7 +399,7 @@
           </li>
           <li class="tarjeta" id="pentiment" data-modo="original" data-acc="narrador navegacion" data-plat="xbox pc" data-castellano="no">
             <img class="icono-juego" src="iconos/pentiment.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-pentiment">Pentiment</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-pentiment">Pentiment</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Ayuda a la navegación</p>
             <p class="plataformas-juego">Xbox · PC</p>
             <p>Una aventura narrativa de misterio que en Xbox se puede jugar entera sin ver.</p>
@@ -418,7 +419,7 @@
           </li>
           <li class="tarjeta" id="final-fantasy-vii" data-modo="mod" data-acc="narrador ad navegacion sonidos" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/final-fantasy-vii.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-final-fantasy-vii">Final Fantasy VII</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-final-fantasy-vii">Final Fantasy VII</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Audiodescripción · Ayuda a la navegación · Sonidos de ayuda</p>
             <p class="plataformas-juego">PC</p>
             <p>Un clásico del rol japonés que la comunidad ha hecho jugable sin ver.</p>
@@ -438,7 +439,7 @@
           </li>
           <li class="tarjeta" id="ace-attorney" data-modo="mod" data-acc="narrador navegacion" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/ace-attorney.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-ace-attorney">Phoenix Wright: Ace Attorney Trilogy</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-ace-attorney">Phoenix Wright: Ace Attorney Trilogy</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación</p>
             <p class="plataformas-juego">PC</p>
             <p>Juicios de risa y misterio que un mod ha hecho jugables sin ver.</p>
@@ -457,7 +458,7 @@
           </li>
           <li class="tarjeta" id="the-quarry" data-modo="mod" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="si">
             <img class="icono-juego" src="iconos/the-quarry.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-the-quarry">The Quarry</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-the-quarry">The Quarry</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación · Sonidos de ayuda · Voces en castellano</p>
             <p class="plataformas-juego">PC</p>
             <p>Terror en 3D para pasarlo de miedo, gracias a un mod de la comunidad.</p>
@@ -476,7 +477,7 @@
           </li>
           <li class="tarjeta" id="dragon-ball-z-kakarot" data-modo="mod" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/dragon-ball-z-kakarot.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-dragon-ball-z-kakarot">Dragon Ball Z: Kakarot</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-dragon-ball-z-kakarot">Dragon Ball Z: Kakarot</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación · Sonidos de ayuda</p>
             <p class="plataformas-juego">PC</p>
             <p>La saga Z entera, con sus DLC, jugable sin ver gracias a un mod.</p>
@@ -495,7 +496,7 @@
           </li>
           <li class="tarjeta" id="the-longest-journey" data-modo="mod" data-acc="narrador ad navegacion" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/the-longest-journey.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-the-longest-journey">The Longest Journey</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-the-longest-journey">The Longest Journey</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Audiodescripción · Ayuda a la navegación</p>
             <p class="plataformas-juego">PC</p>
             <p>Una aventura gráfica de culto, de principio a fin con el teclado y el lector de pantalla.</p>
@@ -514,7 +515,7 @@
           </li>
           <li class="tarjeta" id="stardew-valley" data-modo="mod" data-acc="narrador navegacion" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/stardew-valley.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-stardew-valley">Stardew Valley</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-stardew-valley">Stardew Valley</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación</p>
             <p class="plataformas-juego">PC</p>
             <p>Vida de granja y de pueblo, sin prisas, jugable sin ver gracias a un mod.</p>
@@ -534,7 +535,7 @@
           </li>
           <li class="tarjeta" id="minecraft" data-modo="mod" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/minecraft.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-minecraft">Minecraft (Java Edition)</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-minecraft">Minecraft (Java Edition)</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación · Sonidos de ayuda</p>
             <p class="plataformas-juego">PC</p>
             <p>Construir, explorar y sobrevivir en un mundo de bloques, también sin ver.</p>
@@ -553,7 +554,7 @@
           </li>
           <li class="tarjeta" id="hades" data-modo="mod" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/hades.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-hades">Hades</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-hades">Hades</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación · Sonidos de ayuda</p>
             <p class="plataformas-juego">PC</p>
             <p>Acción rápida en el inframundo griego, con ayudas para jugar de oído.</p>
@@ -572,7 +573,7 @@
           </li>
           <li class="tarjeta" id="hades-ii" data-modo="mod" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/hades-ii.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-hades-ii">Hades II</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-hades-ii">Hades II</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación · Sonidos de ayuda</p>
             <p class="plataformas-juego">PC</p>
             <p>La segunda parte, aún más completa para jugar sin ver.</p>
@@ -592,7 +593,7 @@
           </li>
           <li class="tarjeta" id="factorio" data-modo="mod" data-acc="narrador" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/factorio.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-factorio">Factorio</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-factorio">Factorio</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador</p>
             <p class="plataformas-juego">PC</p>
             <p>Construir y automatizar fábricas enormes, sin ver.</p>
@@ -610,7 +611,7 @@
           </li>
           <li class="tarjeta" id="crusader-kings-iii" data-modo="mod" data-acc="narrador" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/crusader-kings-iii.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-crusader-kings-iii">Crusader Kings III</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-crusader-kings-iii">Crusader Kings III</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador</p>
             <p class="plataformas-juego">PC</p>
             <p>Intrigas, bodas y traiciones en la Edad Media, con el lector de pantalla.</p>
@@ -628,7 +629,7 @@
           </li>
           <li class="tarjeta" id="slay-the-spire" data-modo="mod" data-acc="narrador" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/slay-the-spire.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-slay-the-spire">Slay the Spire</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-slay-the-spire">Slay the Spire</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador</p>
             <p class="plataformas-juego">PC</p>
             <p>Cartas y estrategia por turnos, perfecto para jugar con calma.</p>
@@ -646,7 +647,7 @@
           </li>
           <li class="tarjeta" id="final-fantasy-v" data-modo="mod" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/final-fantasy-v.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-final-fantasy-v">Final Fantasy V Pixel Remaster</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-final-fantasy-v">Final Fantasy V Pixel Remaster</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación · Sonidos de ayuda</p>
             <p class="plataformas-juego">PC</p>
             <p>Rol clásico de Square con el sistema de oficios, accesible con un mod.</p>
@@ -665,7 +666,7 @@
           </li>
           <li class="tarjeta" id="final-fantasy-vi" data-modo="mod" data-acc="narrador navegacion" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/final-fantasy-vi.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-final-fantasy-vi">Final Fantasy VI Pixel Remaster</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-final-fantasy-vi">Final Fantasy VI Pixel Remaster</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación</p>
             <p class="plataformas-juego">PC</p>
             <p>Para muchos, el mejor Final Fantasy clásico, ahora también sin ver.</p>
@@ -684,7 +685,7 @@
           </li>
           <li class="tarjeta" id="hearthstone" data-modo="mod" data-acc="narrador" data-plat="pc" data-castellano="si">
             <img class="icono-juego" src="iconos/hearthstone.svg" alt="" width="48" height="48">
-            <button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-hearthstone">Hearthstone</button>
+            <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-hearthstone">Hearthstone</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Voces en castellano</p>
             <p class="plataformas-juego">PC</p>
             <p>El juego de cartas de Blizzard, con partidas en línea contra otros jugadores.</p>
