@@ -209,8 +209,9 @@
         return;
       }
       var h = Math.floor(t / 3600), m = Math.floor(t % 3600 / 60), sg = t % 60;
-      relojP.textContent = h + ":" + cero(m) + ":" + cero(sg);
-      relojP.setAttribute("aria-label", (EN ? "Opens in " : "Faltan ") + h + " h " + m + " min");
+      var u = function (n, es1, esN, en1, enN) { return n + " " + (n === 1 ? (EN ? en1 : es1) : (EN ? enN : esN)); };
+      var hablado = (EN ? "" : "Quedan ") + u(h, "hora", "horas", "hour", "hours") + " " + u(m, "minuto", "minutos", "minute", "minutes") + " " + u(sg, "segundo", "segundos", "second", "seconds") + (EN ? " to go" : "");
+      relojP.innerHTML = '<span aria-hidden="true">' + h + ":" + cero(m) + ":" + cero(sg) + '</span><span class="solo-lector">' + hablado + '</span>';
     };
     var intervalo = setInterval(tic, 1000);
     tic();
