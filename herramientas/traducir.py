@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup, Comment
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://videociegos.com/"
 PAGINAS = ['index.html','articulos.html','medios.html','eventos.html','colaboraciones.html',
-           'juegos-recomendados.html','videociegoty.html','asesoramiento.html','gracias.html','preguntas-frecuentes.html']
+           'juegos-recomendados.html','videociegoty.html','contacto.html','gracias.html','preguntas-frecuentes.html']
 T = json.load(open(os.path.join(RAIZ,'herramientas','en.json'), encoding='utf-8'))
 ATTRS = ['alt','aria-label','placeholder','title']
 norm = lambda s: ' '.join(s.split())
@@ -58,7 +58,7 @@ for p in PAGINAS:
     if sel:
         sel['href'] = '../' + p; sel['lang'] = 'es'; sel['hreflang'] = 'es'; sel.string = 'Español'; sel['aria-label'] = 'Cambiar idioma a español'
     out = str(soup)
-    if p == 'asesoramiento.html':
+    if p == 'contacto.html':
         for a, b in [('"Enviando…"','"Sending…"'), ('"Nombre: "','"Name: "'), ('"\\nCorreo: "','"\\nEmail: "'),
                      ('"\\nEstudio o empresa: "','"\\nStudio or company: "'), ('"\\nJuego o proyecto: "','"\\nGame or project: "'),
                      ('var asunto = "Nueva consulta de asesoramiento desde la web de Videociegos";','var asunto = "New accessibility consulting enquiry from the Videociegos website";'),

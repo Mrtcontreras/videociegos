@@ -93,22 +93,22 @@ s3=SEC('titulo-otras','Otras dudas','Other questions',
  P(('Mira la ','Check the '),('a','https://blindgaming.net/','Blind Gaming Database','Blind Gaming Database'),(', las reseñas de accesibilidad de ',', the accessibility reviews on '),('a','https://caniplaythat.com/','Can I Play That?','Can I Play That?'),
    (' y lo que cuentan otros jugadores ciegos en redes y en YouTube. La tienda de Xbox también indica qué opciones de accesibilidad tiene cada juego. Y, por supuesto, nuestros ',' and what other blind players say on social media and YouTube. The Xbox store also lists each game’s accessibility features. And, of course, our '),('a',JF,'juegos recomendados','recommended games'),('.','.'))+
  Q('Un juego que me gusta no es accesible. ¿Qué hago?','A game I like isn’t accessible. What can I do?')+
- P(('Díselo al estudio por sus redes o por su soporte: cuantas más personas lo piden, más caso hacen. Y si eres tú quien está haciendo el juego, ','Tell the studio, on social media or through their support: the more people ask, the more they listen. And if you’re the one making the game, '),('a','asesoramiento.html','te ayudamos','we can help'),('.','.'))+
+ P(('Díselo al estudio por sus redes o por su soporte: cuantas más personas lo piden, más caso hacen. Y si eres tú quien está haciendo el juego, ','Tell the studio, on social media or through their support: the more people ask, the more they listen. And if you’re the one making the game, '),('a','contacto.html','te ayudamos','we can help'),('.','.'))+
  Q('¿Tienes otra pregunta?','Got another question?')+
  P(('Escríbenos en X: ','Write to us on X: '),('a','https://x.com/videociegos','@videociegos','@videociegos'),('.','.')))
 
-head=open(R+'asesoramiento.html',encoding='utf-8').read()
+head=open(R+'contacto.html',encoding='utf-8').read()
 top=head[:head.index('  <main id="contenido">')].replace('\n          <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>','')
 D_ES='Cómo empezar a jugar sin ver, qué es un mod y cómo se instala, y otras dudas sobre videojuegos accesibles.'
 D_EN='How to start playing without sight, what a mod is and how to install one, and other questions about accessible games.'
 add(D_ES,D_EN); add('Preguntas frecuentes · Videociegos','FAQ · Videociegos'); add('Preguntas frecuentes','FAQ')
 SUB_ES='Cómo empezar a jugar sin ver, qué es un mod, cómo se instala y otras dudas que nos llegan a menudo.'
 add(SUB_ES,'How to start playing without sight, what a mod is, how to install one and other questions we often get.')
-top=top.replace('Asesoramiento · Videociegos','Preguntas frecuentes · Videociegos')
+top=top.replace('Contacto · Videociegos','Preguntas frecuentes · Videociegos')
 top=re.sub(r'content="Asesoramiento de accesibilidad[^"]*"',f'content="{D_ES}"',top)
-top=top.replace('asesoramiento.html','preguntas-frecuentes.html')
-top=top.replace('<li><a href="preguntas-frecuentes.html" aria-current="page">Asesoramiento</a></li>','<li><a href="asesoramiento.html">Asesoramiento</a></li>\n          <li><a href="preguntas-frecuentes.html" aria-current="page">Preguntas frecuentes</a></li>')
-top=re.sub(r'<h1>Asesoramiento</h1>\s*<p>[^<]*</p>',f'<h1>Preguntas frecuentes</h1>\n      <p>{SUB_ES}</p>',top)
+top=top.replace('contacto.html','preguntas-frecuentes.html')
+top=top.replace('<li><a href="preguntas-frecuentes.html" aria-current="page">Contacto</a></li>','<li><a href="preguntas-frecuentes.html" aria-current="page">Preguntas frecuentes</a></li>\n          <li><a href="contacto.html">Contacto</a></li>')
+top=re.sub(r'<h1>Contacto</h1>\s*<p>[^<]*</p>',f'<h1>Preguntas frecuentes</h1>\n      <p>{SUB_ES}</p>',top)
 tail=head[head.index('  <footer'):] if '  <footer' in head else None
 assert tail
 tail=re.sub(r'<script>(?!.*src).*?</script>\s*','',tail,flags=re.S) if '<script>' in tail else tail

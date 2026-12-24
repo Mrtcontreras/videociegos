@@ -17,7 +17,7 @@ FormSubmit se cae a menudo. Ahora el formulario se envía en segundo plano y, si
 
 Para usar Web3Forms, que es más fiable:
 1. Entra en https://web3forms.com, escribe videociegos@gmail.com y pide la clave (Access Key). Llega por correo.
-2. En `asesoramiento.html`, busca `data-web3forms=""` y pega la clave entre las comillas.
+2. En `contacto.html`, busca `data-web3forms=""` y pega la clave entre las comillas.
 
 ## Versión en inglés
 
