@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup, Comment
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://videociegos.com/"
 PAGINAS = ['index.html','articulos.html','medios.html','eventos.html','colaboraciones.html',
-           'juegos-favoritos.html','videociegoty.html','asesoramiento.html','gracias.html','preguntas-frecuentes.html']
+           'juegos-recomendados.html','videociegoty.html','asesoramiento.html','gracias.html','preguntas-frecuentes.html']
 T = json.load(open(os.path.join(RAIZ,'herramientas','en.json'), encoding='utf-8'))
 ATTRS = ['alt','aria-label','placeholder','title']
 norm = lambda s: ' '.join(s.split())
@@ -48,7 +48,7 @@ for p in PAGINAS:
                 tag['href'] = BASE + 'en/' + ('' if p=='index.html' else p); continue
             if tag.name == 'link' and tag.get('rel') and 'alternate' in tag['rel']: continue
             if v and es_recurso(v): tag[a] = '../' + v
-            elif v and v.startswith('top10.html'): tag[a] = v.replace('top10.html','juegos-favoritos.html')
+            elif v and v.startswith('top10.html'): tag[a] = v.replace('top10.html','juegos-recomendados.html')
     for tag in soup.find_all(True):
         if tag.name not in ('html','head','title','meta') and tag.get_text(strip=True) == 'Videociegos' and not tag.find(True):
             tag['lang'] = 'es'

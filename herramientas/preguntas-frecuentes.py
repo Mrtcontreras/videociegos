@@ -26,7 +26,7 @@ def SEC(id,es,en,body):
       </section>
 
 '''
-JF='juegos-favoritos.html'
+JF='juegos-recomendados.html'
 s1=SEC('titulo-empezar','Empezar a jugar','Getting started',
  Q('¿Se puede jugar a videojuegos sin ver?','Can you play video games without sight?')+
  P(('Sí. Cada vez más juegos traen opciones para personas ciegas o con baja visión: menús que se leen en voz alta, audiodescripción de las escenas, sonidos que avisan de obstáculos, enemigos y objetos, o ayudas para no perderse. Y cuando el juego no las trae, a veces las añade la comunidad con un mod.',
