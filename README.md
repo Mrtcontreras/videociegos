@@ -31,4 +31,4 @@ Los titulares de prensa se dejan en español a propósito. El logro secreto (efe
 
 ## Iconos de los juegos
 
-Los iconos de Juegos favoritos y VideocieGOTY son dibujos originales en pixel art (carpeta `iconos/`), generados con `python3 herramientas/iconos.py`. Son decorativos (`alt=""`), así que el lector de pantalla los salta. Para un juego nuevo, añade su dibujo en ese script con el mismo nombre que el `id` de su ficha.
+Los iconos de Juegos recomendados y VideocieGOTY son dibujos originales en pixel art (carpeta `iconos/`), generados con `python3 herramientas/iconos.py`. Son decorativos (`alt=""`), así que el lector de pantalla los salta. Para un juego nuevo, añade su dibujo en ese script con el mismo nombre que el `id` de su ficha.

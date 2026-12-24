@@ -53,7 +53,7 @@ s1=SEC('titulo-empezar','Empezar a jugar','Getting started',
     [('Para pelear: ','For fighting: '),('a',JF+'#mortal-kombat-1','Mortal Kombat 1','Mortal Kombat 1'),(' o ',' or '),('a',JF+'#street-fighter-6','Street Fighter 6','Street Fighter 6'),('.','.')],
     [('Para conducir: ','For driving: '),('a',JF+'#forza-motorsport','Forza Motorsport','Forza Motorsport'),('.','.')],
     [('Para una gran aventura: ','For a big adventure: '),('a',JF+'#the-last-of-us-2','The Last of Us Parte II','The Last of Us Part II'),('.','.')])+
- P(('En ','In '),('a',JF,'Juegos favoritos','Favourite games'),(' puedes filtrar por plataforma, por opciones de accesibilidad y por si está doblado al castellano.',' you can filter by platform, by accessibility options and by whether it has Spanish voices.'))+
+ P(('En ','In '),('a',JF,'Juegos recomendados','Recommended games'),(' puedes filtrar por plataforma, por opciones de accesibilidad y por si está doblado al castellano.',' you can filter by platform, by accessibility options and by whether it has Spanish voices.'))+
  Q('¿Es normal perderse al principio?','Is it normal to get lost at first?')+
  P(('Totalmente. Los primeros ratos son para aprender a orientarse por el sonido. Baja la dificultad, activa todas las ayudas sin complejos y date tiempo: se coge el truco antes de lo que parece.','Totally. The first sessions are for learning to find your way by sound. Lower the difficulty, turn on every assist without a second thought and give yourself time: you get the hang of it sooner than you’d think.')))
 
@@ -91,7 +91,7 @@ s3=SEC('titulo-otras','Otras dudas','Other questions',
     'Of course. As well as co-op games, Xbox has Copilot, which makes two controllers work as one: someone can help you through a tricky moment without taking your controller. PlayStation 5 has a similar option.'))+
  Q('¿Cómo sé si un juego es accesible antes de comprarlo?','How do I know if a game is accessible before buying it?')+
  P(('Mira la ','Check the '),('a','https://blindgaming.net/','Blind Gaming Database','Blind Gaming Database'),(', las reseñas de accesibilidad de ',', the accessibility reviews on '),('a','https://caniplaythat.com/','Can I Play That?','Can I Play That?'),
-   (' y lo que cuentan otros jugadores ciegos en redes y en YouTube. La tienda de Xbox también indica qué opciones de accesibilidad tiene cada juego. Y, por supuesto, nuestros ',' and what other blind players say on social media and YouTube. The Xbox store also lists each game’s accessibility features. And, of course, our '),('a',JF,'juegos favoritos','favourite games'),('.','.'))+
+   (' y lo que cuentan otros jugadores ciegos en redes y en YouTube. La tienda de Xbox también indica qué opciones de accesibilidad tiene cada juego. Y, por supuesto, nuestros ',' and what other blind players say on social media and YouTube. The Xbox store also lists each game’s accessibility features. And, of course, our '),('a',JF,'juegos recomendados','recommended games'),('.','.'))+
  Q('Un juego que me gusta no es accesible. ¿Qué hago?','A game I like isn’t accessible. What can I do?')+
  P(('Díselo al estudio por sus redes o por su soporte: cuantas más personas lo piden, más caso hacen. Y si eres tú quien está haciendo el juego, ','Tell the studio, on social media or through their support: the more people ask, the more they listen. And if you’re the one making the game, '),('a','asesoramiento.html','te ayudamos','we can help'),('.','.'))+
  Q('¿Tienes otra pregunta?','Got another question?')+
