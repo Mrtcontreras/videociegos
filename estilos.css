@@ -296,3 +296,9 @@ html.antes body > :not(.pantalla-cuenta) { display: none !important; }
 .boton-otra { margin-top: 1.4rem; }
 .enlace-test { margin: 1rem 0; }
 .boton-otra { font: inherit; font-weight: 800; color: var(--fondo); background: var(--acento); border: 0; border-radius: 999px; padding: 0.6rem 1.3rem; cursor: pointer; }
+.nav-test { display: flex; gap: 0.8rem; flex-wrap: wrap; margin-top: 1.2rem; }
+.boton-paso { font: inherit; font-weight: 800; color: var(--fondo); background: var(--acento); border: 0; border-radius: 999px; padding: 0.6rem 1.4rem; cursor: pointer; }
+.boton-paso.secundario { color: var(--acento); background: transparent; border: 2px solid var(--acento); }
+.nav-test .boton { margin-top: 0; }
+.resultado-juego .porque { margin: 0.5rem 0 0; color: var(--acento); font-weight: 700; }
+[hidden] { display: none !important; }

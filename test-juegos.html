@@ -27,7 +27,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="icono-32.png">
   <link rel="icon" type="image/png" sizes="512x512" href="icono.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="estilos.css?v=7">
+  <link rel="stylesheet" href="estilos.css?v=9">
   <script src="efectos.js?v=9" defer></script>
 </head>
 <body>
@@ -60,9 +60,9 @@
       <section class="bloque" aria-labelledby="titulo-preguntas">
         <h2 id="titulo-preguntas">Cinco preguntas</h2>
         <form id="form-test" class="filtros formulario-test">
-          <fieldset>
-            <legend>1. ¿Qué te apetece?</legend>
-            <p class="ayuda-test">Puedes marcar varias. Si no marcas ninguna, valen todas.</p>
+          <fieldset class="paso-test" aria-describedby="ayuda-tema">
+            <legend>Pregunta 1 de 5: ¿Qué te apetece?</legend>
+            <p class="ayuda-test" id="ayuda-tema">Puedes marcar varias, o ninguna si te da igual.</p>
             <label><input type="checkbox" name="tema" value="historia"> Historias y decisiones</label>
             <label><input type="checkbox" name="tema" value="accion"> Acción y aventura</label>
             <label><input type="checkbox" name="tema" value="lucha"> Lucha</label>
@@ -75,30 +75,30 @@
             <label><input type="checkbox" name="tema" value="musica"> Música</label>
             <label><input type="checkbox" name="tema" value="tranquilo"> Algo tranquilo, sin prisas</label>
           </fieldset>
-          <fieldset>
-            <legend>2. ¿Dónde vas a jugar?</legend>
-            <p class="ayuda-test">Marca todas las que tengas. Si no marcas ninguna, valen todas.</p>
+          <fieldset class="paso-test" aria-describedby="ayuda-plat">
+            <legend>Pregunta 2 de 5: ¿Dónde vas a jugar?</legend>
+            <p class="ayuda-test" id="ayuda-plat">Marca las que tengas, o ninguna si te da igual.</p>
             <label><input type="checkbox" name="plat" value="ps"> PlayStation</label>
             <label><input type="checkbox" name="plat" value="xbox"> Xbox</label>
             <label><input type="checkbox" name="plat" value="switch"> Nintendo Switch</label>
             <label><input type="checkbox" name="plat" value="pc"> Ordenador</label>
             <label><input type="checkbox" name="plat" value="movil"> Móvil</label>
           </fieldset>
-          <fieldset>
-            <legend>3. ¿Qué necesitas sí o sí?</legend>
-            <p class="ayuda-test">Solo se recomendarán juegos que tengan todo lo que marques.</p>
+          <fieldset class="paso-test" aria-describedby="ayuda-acc">
+            <legend>Pregunta 3 de 5: ¿Qué necesitas sí o sí?</legend>
+            <p class="ayuda-test" id="ayuda-acc">Solo saldrán juegos con todo lo que marques.</p>
             <label><input type="checkbox" name="acc" value="narrador"> Que lea los menús y los textos</label>
             <label><input type="checkbox" name="acc" value="ad"> Audiodescripción de las escenas</label>
             <label><input type="checkbox" name="acc" value="navegacion"> Ayuda para moverme y no perderme</label>
             <label><input type="checkbox" name="acc" value="sonidos"> Sonidos que avisan de lo que hay alrededor</label>
           </fieldset>
-          <fieldset>
-            <legend>4. ¿Te importa instalar un mod en el ordenador?</legend>
+          <fieldset class="paso-test">
+            <legend>Pregunta 4 de 5: ¿Te importa instalar un mod en el ordenador?</legend>
             <label><input type="radio" name="mods" value="si" checked> No me importa, valen juegos con mod</label>
             <label><input type="radio" name="mods" value="no"> Prefiero que la accesibilidad venga en el juego</label>
           </fieldset>
-          <fieldset>
-            <legend>5. Idioma</legend>
+          <fieldset class="paso-test">
+            <legend>Pregunta 5 de 5: Idioma</legend>
             <label><input type="checkbox" name="castellano" value="si"> Solo juegos con voces en castellano</label>
           </fieldset>
           <button type="submit" class="boton">Ver mis juegos</button>
@@ -115,6 +115,6 @@
     </div>
   </footer>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "67f72f09fea84635b78cd87f17653fe6"}'></script>
-  <script src="test.js" defer></script>
+  <script src="test.js?v=2" defer></script>
 </body>
 </html>

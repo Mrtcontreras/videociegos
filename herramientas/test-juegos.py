@@ -3,8 +3,8 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 T = json.load(open(R + 'herramientas/en.json', encoding='utf-8'))
 def add(es, en): T[' '.join(es.split())] = en; return H.escape(es, False)
 def grupo(nombre, leyenda, opciones, tipo='checkbox', ayuda=None):
-    out = f'          <fieldset>\n            <legend>{add(*leyenda)}</legend>\n'
-    if ayuda: out += f'            <p class="ayuda-test">{add(*ayuda)}</p>\n'
+    out = f'          <fieldset class="paso-test"' + (f' aria-describedby="ayuda-{nombre}"' if ayuda else '') + f'>\n            <legend>{add(*leyenda)}</legend>\n'
+    if ayuda: out += f'            <p class="ayuda-test" id="ayuda-{nombre}">{add(*ayuda)}</p>\n'
     for i, (valor, es, en) in enumerate(opciones):
         marc = ' checked' if tipo == 'radio' and i == 0 else ''
         out += f'            <label><input type="{tipo}" name="{nombre}" value="{valor}"{marc}> {add(es, en)}</label>\n'
@@ -12,27 +12,27 @@ def grupo(nombre, leyenda, opciones, tipo='checkbox', ayuda=None):
 cuerpo = '''      <section class="bloque" aria-labelledby="titulo-preguntas">
         <h2 id="titulo-preguntas">''' + add('Cinco preguntas', 'Five questions') + '''</h2>
         <form id="form-test" class="filtros formulario-test">
-''' + grupo('tema', ('1. ¿Qué te apetece?', '1. What are you in the mood for?'), [
+''' + grupo('tema', ('Pregunta 1 de 5: ¿Qué te apetece?', 'Question 1 of 5: What are you in the mood for?'), [
     ('historia', 'Historias y decisiones', 'Stories and choices'), ('accion', 'Acción y aventura', 'Action and adventure'),
     ('lucha', 'Lucha', 'Fighting'), ('conduccion', 'Conducción', 'Driving'), ('rol', 'Rol', 'Role-playing'),
     ('estrategia', 'Estrategia y construcción', 'Strategy and building'), ('cartas', 'Cartas', 'Cards'),
     ('terror', 'Terror', 'Horror'), ('misterio', 'Misterio e investigación', 'Mystery and investigation'),
     ('musica', 'Música', 'Music'), ('tranquilo', 'Algo tranquilo, sin prisas', 'Something relaxed, at your own pace')],
-    ayuda=('Puedes marcar varias. Si no marcas ninguna, valen todas.', 'You can tick several. If you tick none, any will do.')) + \
-grupo('plat', ('2. ¿Dónde vas a jugar?', '2. Where will you play?'), [
+    ayuda=('Puedes marcar varias, o ninguna si te da igual.', 'Tick as many as you like, or none if you don’t mind.')) + \
+grupo('plat', ('Pregunta 2 de 5: ¿Dónde vas a jugar?', 'Question 2 of 5: Where will you play?'), [
     ('ps', 'PlayStation', 'PlayStation'), ('xbox', 'Xbox', 'Xbox'), ('switch', 'Nintendo Switch', 'Nintendo Switch'),
     ('pc', 'Ordenador', 'Computer'), ('movil', 'Móvil', 'Phone')],
-    ayuda=('Marca todas las que tengas. Si no marcas ninguna, valen todas.', 'Tick all the ones you have. If you tick none, any will do.')) + \
-grupo('acc', ('3. ¿Qué necesitas sí o sí?', '3. What do you absolutely need?'), [
+    ayuda=('Marca las que tengas, o ninguna si te da igual.', 'Tick the ones you have, or none if you don’t mind.')) + \
+grupo('acc', ('Pregunta 3 de 5: ¿Qué necesitas sí o sí?', 'Question 3 of 5: What do you absolutely need?'), [
     ('narrador', 'Que lea los menús y los textos', 'Menus and text read aloud'),
     ('ad', 'Audiodescripción de las escenas', 'Audio description of scenes'),
     ('navegacion', 'Ayuda para moverme y no perderme', 'Help moving around and not getting lost'),
     ('sonidos', 'Sonidos que avisan de lo que hay alrededor', 'Sounds that tell me what is around')],
-    ayuda=('Solo se recomendarán juegos que tengan todo lo que marques.', 'Only games that have everything you tick will be recommended.')) + \
-grupo('mods', ('4. ¿Te importa instalar un mod en el ordenador?', '4. Do you mind installing a mod on a computer?'), [
+    ayuda=('Solo saldrán juegos con todo lo que marques.', 'Only games with everything you tick will come up.')) + \
+grupo('mods', ('Pregunta 4 de 5: ¿Te importa instalar un mod en el ordenador?', 'Question 4 of 5: Do you mind installing a mod on a computer?'), [
     ('si', 'No me importa, valen juegos con mod', 'I don’t mind, games with mods are fine'),
     ('no', 'Prefiero que la accesibilidad venga en el juego', 'I’d rather the accessibility be built into the game')], tipo='radio') + \
-grupo('castellano', ('5. Idioma', '5. Language'), [
+grupo('castellano', ('Pregunta 5 de 5: Idioma', 'Question 5 of 5: Language'), [
     ('si', 'Solo juegos con voces en castellano', 'Only games with Spanish (Spain) voices')]) + \
 '          <button type="submit" class="boton">' + add('Ver mis juegos', 'Show my games') + '''</button>
         </form>
@@ -54,7 +54,7 @@ top = top.replace('<li><a href="juegos-recomendados.html">Juegos recomendados</a
 top = re.sub(r'<h1>Contacto</h1>\s*<p>[^<]*</p>', '<h1>Test de juegos</h1>\n      <p>' + SUB + '</p>', top)
 tail = head[head.index('  <footer'):]
 tail = re.sub(r'<script>(?!.*src).*?</script>\s*', '', tail, flags=re.S)
-tail = tail.replace('</body>', '  <script src="test.js" defer></script>\n</body>')
+tail = tail.replace('</body>', '  <script src="test.js?v=2" defer></script>\n</body>')
 open(R + 'test-juegos.html', 'w', encoding='utf-8').write(top + '  <main id="contenido">\n    <div class="contenedor">\n' + cuerpo + '    </div>\n  </main>\n\n' + tail)
 json.dump(T, open(R + 'herramientas/en.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print('ok')

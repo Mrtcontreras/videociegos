@@ -28,7 +28,7 @@
 <link href="../icono-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="../icono.png" rel="icon" sizes="512x512" type="image/png"/>
 <link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
-<link href="../estilos.css?v=7" rel="stylesheet"/>
+<link href="../estilos.css?v=9" rel="stylesheet"/>
 <script defer="" src="../efectos.js?v=9"></script>
 </head>
 <body>
@@ -60,9 +60,9 @@
 <section aria-labelledby="titulo-preguntas" class="bloque">
 <h2 id="titulo-preguntas">Five questions</h2>
 <form class="filtros formulario-test" id="form-test">
-<fieldset>
-<legend>1. What are you in the mood for?</legend>
-<p class="ayuda-test">You can tick several. If you tick none, any will do.</p>
+<fieldset aria-describedby="ayuda-tema" class="paso-test">
+<legend>Question 1 of 5: What are you in the mood for?</legend>
+<p class="ayuda-test" id="ayuda-tema">Tick as many as you like, or none if you don’t mind.</p>
 <label><input name="tema" type="checkbox" value="historia"/> Stories and choices</label>
 <label><input name="tema" type="checkbox" value="accion"/> Action and adventure</label>
 <label><input name="tema" type="checkbox" value="lucha"/> Fighting</label>
@@ -75,30 +75,30 @@
 <label><input name="tema" type="checkbox" value="musica"/> Music</label>
 <label><input name="tema" type="checkbox" value="tranquilo"/> Something relaxed, at your own pace</label>
 </fieldset>
-<fieldset>
-<legend>2. Where will you play?</legend>
-<p class="ayuda-test">Tick all the ones you have. If you tick none, any will do.</p>
+<fieldset aria-describedby="ayuda-plat" class="paso-test">
+<legend>Question 2 of 5: Where will you play?</legend>
+<p class="ayuda-test" id="ayuda-plat">Tick the ones you have, or none if you don’t mind.</p>
 <label><input name="plat" type="checkbox" value="ps"/> PlayStation</label>
 <label><input name="plat" type="checkbox" value="xbox"/> Xbox</label>
 <label><input name="plat" type="checkbox" value="switch"/> Nintendo Switch</label>
 <label><input name="plat" type="checkbox" value="pc"/> Computer</label>
 <label><input name="plat" type="checkbox" value="movil"/> Phone</label>
 </fieldset>
-<fieldset>
-<legend>3. What do you absolutely need?</legend>
-<p class="ayuda-test">Only games that have everything you tick will be recommended.</p>
+<fieldset aria-describedby="ayuda-acc" class="paso-test">
+<legend>Question 3 of 5: What do you absolutely need?</legend>
+<p class="ayuda-test" id="ayuda-acc">Only games with everything you tick will come up.</p>
 <label><input name="acc" type="checkbox" value="narrador"/> Menus and text read aloud</label>
 <label><input name="acc" type="checkbox" value="ad"/> Audio description of scenes</label>
 <label><input name="acc" type="checkbox" value="navegacion"/> Help moving around and not getting lost</label>
 <label><input name="acc" type="checkbox" value="sonidos"/> Sounds that tell me what is around</label>
 </fieldset>
-<fieldset>
-<legend>4. Do you mind installing a mod on a computer?</legend>
+<fieldset class="paso-test">
+<legend>Question 4 of 5: Do you mind installing a mod on a computer?</legend>
 <label><input checked="" name="mods" type="radio" value="si"/> I don’t mind, games with mods are fine</label>
 <label><input name="mods" type="radio" value="no"/> I’d rather the accessibility be built into the game</label>
 </fieldset>
-<fieldset>
-<legend>5. Language</legend>
+<fieldset class="paso-test">
+<legend>Question 5 of 5: Language</legend>
 <label><input name="castellano" type="checkbox" value="si"/> Only games with Spanish (Spain) voices</label>
 </fieldset>
 <button class="boton" type="submit">Show my games</button>
@@ -113,6 +113,6 @@
 </div>
 </footer>
 <script data-cf-beacon='{"token": "67f72f09fea84635b78cd87f17653fe6"}' src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script>
-<script defer="" src="../test.js"></script>
+<script defer="" src="../test.js?v=2"></script>
 </body>
 </html>

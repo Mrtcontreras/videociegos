@@ -8,13 +8,50 @@
     titulo: "Your recommendations", cargando: "Looking for games…", error: "The game list couldn’t be loaded. Please try again.",
     sinTema: "No game matches the themes you chose and everything else you need, but these ones do tick all your other boxes:",
     nada: "No game meets all of that at the moment. Try unticking an accessibility feature, adding a platform or allowing mods.",
-    ver: "See full profile", otra: "Start the test again", uno: "1 game for you:", varios: " games for you:"
+    ver: "See full profile", otra: "Start the test again", uno: "We recommend 1 game:", varios: " games we recommend:", sig: "Next", ant: "Back", porque: "Why: "
   } : {
     titulo: "Tus recomendaciones", cargando: "Buscando juegos…", error: "No se ha podido cargar la lista de juegos. Inténtalo de nuevo.",
     sinTema: "Ningún juego encaja con las temáticas que has elegido y con todo lo demás que necesitas, pero estos cumplen todo lo demás:",
     nada: "Ahora mismo ningún juego cumple todo eso. Prueba a quitar alguna opción de accesibilidad, añadir una plataforma o aceptar mods.",
-    ver: "Ver la ficha completa", otra: "Volver a hacer el test", uno: "1 juego para ti:", varios: " juegos para ti:"
+    ver: "Ver la ficha completa", otra: "Volver a hacer el test", uno: "Te recomendamos 1 juego:", varios: " juegos que te recomendamos:", sig: "Siguiente", ant: "Anterior", porque: "Por qué: "
   };
+  var NOMBRES = EN ? {
+    historia: "stories and choices", accion: "action and adventure", lucha: "fighting", conduccion: "driving", rol: "role-playing",
+    estrategia: "strategy", cartas: "cards", terror: "horror", misterio: "mystery", musica: "music", tranquilo: "relaxed",
+    narrador: "reads menus and text", ad: "audio description", navegacion: "navigation help", sonidos: "sound cues",
+    ps: "PlayStation", xbox: "Xbox", switch: "Switch", pc: "computer", movil: "phone", mod: "with a mod", original: "no mods needed", castellano: "Spanish voices"
+  } : {
+    historia: "historia y decisiones", accion: "acción y aventura", lucha: "lucha", conduccion: "conducción", rol: "rol",
+    estrategia: "estrategia", cartas: "cartas", terror: "terror", misterio: "misterio", musica: "música", tranquilo: "tranquilo",
+    narrador: "lee menús y textos", ad: "audiodescripción", navegacion: "ayuda para moverte", sonidos: "sonidos de ayuda",
+    ps: "PlayStation", xbox: "Xbox", switch: "Switch", pc: "ordenador", movil: "móvil", mod: "con mod", original: "sin mods", castellano: "voces en castellano"
+  };
+  var lista = function (arr) {
+    if (arr.length < 2) return arr.join("");
+    return arr.slice(0, -1).join(", ") + (EN ? " and " : " y ") + arr[arr.length - 1];
+  };
+  var pasos = Array.prototype.slice.call(form.querySelectorAll(".paso-test"));
+  var enviar = form.querySelector('button[type="submit"]');
+  var actual = 0;
+  var mostrar = function (n, enfocar) {
+    actual = n;
+    pasos.forEach(function (f, i) { f.hidden = i !== n; });
+    if (enfocar) { var primero = pasos[n].querySelector("input"); if (primero) primero.focus(); }
+  };
+  pasos.forEach(function (f, i) {
+    var nav = document.createElement("div");
+    nav.className = "nav-test";
+    if (i > 0) {
+      var a = document.createElement("button"); a.type = "button"; a.className = "boton-paso secundario"; a.textContent = T.ant;
+      a.addEventListener("click", function () { mostrar(i - 1, true); }); nav.appendChild(a);
+    }
+    if (i < pasos.length - 1) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "boton-paso"; b.textContent = T.sig;
+      b.addEventListener("click", function () { mostrar(i + 1, true); }); nav.appendChild(b);
+    } else if (enviar) { nav.appendChild(enviar); }
+    f.appendChild(nav);
+  });
+  mostrar(0, false);
   var marcados = function (nombre) {
     return Array.prototype.map.call(form.querySelectorAll('input[name="' + nombre + '"]:checked'), function (i) { return i.value; });
   };
@@ -41,18 +78,23 @@
       return juegos;
     });
   };
-  var tarjeta = function (j) {
+  var tarjeta = function (j, temas, plats, acc, mods, cast) {
+    var motivos = [];
+    var t = temas.filter(function (x) { return j.temas.indexOf(x) > -1; }).map(function (x) { return NOMBRES[x]; });
+    if (t.length) motivos.push(lista(t));
+    var a = acc.map(function (x) { return NOMBRES[x]; });
+    if (a.length) motivos.push(lista(a));
+    var p = (plats.length ? plats.filter(function (x) { return j.plat.indexOf(x) > -1; }) : j.plat).map(function (x) { return NOMBRES[x] || x; });
+    if (p.length) motivos.push((EN ? "on " : "en ") + lista(p));
+    motivos.push(NOMBRES[j.modo]);
+    if (cast) motivos.push(NOMBRES.castellano);
     var li = document.createElement("li");
     li.className = "tarjeta resultado-juego";
     li.innerHTML = '<img class="icono-juego" src="' + BASE + 'iconos/' + j.id + '.svg" alt="" width="48" height="48">' +
-      '<h3><a href="juegos-recomendados.html#' + j.id + '"></a></h3>' +
-      '<p class="etiquetas-juego"></p><p class="plataformas-juego"></p><p class="resumen"></p>';
-    var a = li.querySelector("h3 a");
-    a.textContent = j.nombre;
-    a.setAttribute("aria-label", j.nombre + ". " + T.ver);
-    li.querySelector(".etiquetas-juego").textContent = j.etiquetas;
-    li.querySelector(".plataformas-juego").textContent = j.plataformas;
+      '<h3><a href="juegos-recomendados.html#' + j.id + '"></a></h3><p class="resumen"></p><p class="porque"></p>';
+    li.querySelector("h3 a").textContent = j.nombre;
     li.querySelector(".resumen").textContent = j.resumen;
+    li.querySelector(".porque").textContent = T.porque + motivos.join("; ") + ".";
     return li;
   };
   form.addEventListener("submit", function (e) {
@@ -82,14 +124,14 @@
       if (elegidos.length) {
         var ul = document.createElement("ul");
         ul.className = "tarjetas resultados-test";
-        elegidos.forEach(function (j) { ul.appendChild(tarjeta(j)); });
+        elegidos.forEach(function (j) { ul.appendChild(tarjeta(j, temas, plats, acc, mods, cast)); });
         zona.appendChild(ul);
       }
       var otra = document.createElement("button");
       otra.type = "button"; otra.className = "boton boton-otra"; otra.textContent = T.otra;
       otra.addEventListener("click", function () {
         form.reset(); zona.hidden = true; zona.innerHTML = "";
-        var primero = form.querySelector("input"); if (primero) primero.focus();
+        mostrar(0, true);
       });
       zona.appendChild(otra);
       document.getElementById("titulo-resultado").focus();
