@@ -13,12 +13,12 @@ cuerpo = '''      <section class="bloque" aria-labelledby="titulo-preguntas">
         <h2 id="titulo-preguntas">''' + add('Cinco preguntas', 'Five questions') + '''</h2>
         <form id="form-test" class="filtros formulario-test">
 ''' + grupo('tema', ('Pregunta 1 de 5: ¿Qué tipo de juego te gusta?', 'Question 1 of 5: What kind of game do you like?'), [
-    ('aventura', 'Aventura narrativa o gráfica', 'Narrative or point-and-click adventure'), ('accion', 'Acción y aventura', 'Action-adventure'),
+    ('accion', 'Acción', 'Action'), ('aventura', 'Aventura', 'Adventure'),
     ('lucha', 'Lucha', 'Fighting'), ('rol', 'Rol', 'Role-playing (RPG)'), ('roguelike', 'Roguelike: partidas cortas que se repiten', 'Roguelike: short runs you play again and again'),
     ('conduccion', 'Conducción', 'Racing'), ('estrategia', 'Estrategia', 'Strategy'), ('simulacion', 'Simulación y construcción', 'Simulation and building'),
     ('cartas', 'Cartas', 'Card games'), ('terror', 'Terror', 'Horror'), ('misterio', 'Misterio e investigación', 'Mystery and investigation'),
     ('musical', 'Musical', 'Musical'), ('puzles', 'Puzles', 'Puzzles')],
-    ayuda=('Puedes marcar varias, o ninguna si te da igual.', 'Tick as many as you like, or none if you don’t mind.')) + \
+    ayuda=('Puedes marcar varias, o ninguna si te da igual. Primero saldrán los juegos que reúnan más de lo que marques.', 'Tick as many as you like, or none if you don’t mind. Games that match more of your choices come first.')) + \
 grupo('plat', ('Pregunta 2 de 5: ¿Dónde vas a jugar?', 'Question 2 of 5: Where will you play?'), [
     ('ps', 'PlayStation', 'PlayStation'), ('xbox', 'Xbox', 'Xbox'), ('switch', 'Nintendo Switch', 'Nintendo Switch'),
     ('pc', 'Ordenador', 'Computer'), ('movil', 'Móvil', 'Phone')],
@@ -54,7 +54,7 @@ top = top.replace('<li><a href="juegos-recomendados.html">Juegos recomendados</a
 top = re.sub(r'<h1>Contacto</h1>\s*<p>[^<]*</p>', '<h1>Test de juegos</h1>\n      <p>' + SUB + '</p>', top)
 tail = head[head.index('  <footer'):]
 tail = re.sub(r'<script>(?!.*src).*?</script>\s*', '', tail, flags=re.S)
-tail = tail.replace('</body>', '  <script src="test.js?v=3" defer></script>\n</body>')
+tail = tail.replace('</body>', '  <script src="test.js?v=4" defer></script>\n</body>')
 open(R + 'test-juegos.html', 'w', encoding='utf-8').write(top + '  <main id="contenido">\n    <div class="contenedor">\n' + cuerpo + '    </div>\n  </main>\n\n' + tail)
 json.dump(T, open(R + 'herramientas/en.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print('ok')

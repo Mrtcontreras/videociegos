@@ -576,5 +576,8 @@
 "Estrategia": "Strategy",
 "Simulación y construcción": "Simulation and building",
 "Musical": "Musical",
-"Puzles": "Puzzles"
+"Puzles": "Puzzles",
+"Puedes marcar varias, o ninguna si te da igual. Primero saldrán los juegos que reúnan más de lo que marques.": "Tick as many as you like, or none if you don’t mind. Games that match more of your choices come first.",
+"Acción": "Action",
+"Aventura": "Adventure"
 }
