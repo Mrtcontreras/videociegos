@@ -286,3 +286,13 @@ html.antes body > :not(.pantalla-cuenta) { display: none !important; }
 .pantalla-reloj { margin: 1rem 0 0; font-size: clamp(2.8rem, 14vw, 5rem); font-weight: 900; color: var(--acento); font-variant-numeric: tabular-nums; letter-spacing: 0.04em; }
 .pantalla-cuenta { position: relative; }
 .idioma-pantalla { position: absolute; top: 1.2rem; right: 1.2rem; margin: 0; }
+.formulario-test fieldset { margin-bottom: 1.4rem; }
+.formulario-test legend { font-weight: 800; font-size: 1.1rem; }
+.ayuda-test { margin: 0.2rem 0 0.6rem; opacity: 0.85; }
+.formulario-test .boton { margin-top: 0.4rem; font-size: 1.05rem; }
+.resultado-juego { position: relative; }
+.resultado-juego h3 { margin: 0 0 0.4rem; padding-right: 3.5rem; font-size: 1.15rem; }
+.resultado-juego .resumen { margin: 0.4rem 0 0; }
+.boton-otra { margin-top: 1.4rem; }
+.enlace-test { margin: 1rem 0; }
+.boton-otra { font: inherit; font-weight: 800; color: var(--fondo); background: var(--acento); border: 0; border-radius: 999px; padding: 0.6rem 1.3rem; cursor: pointer; }

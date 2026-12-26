@@ -32,3 +32,7 @@ Los titulares de prensa se dejan en español a propósito. El logro secreto (efe
 ## Iconos de los juegos
 
 Los iconos de Juegos recomendados y VideocieGOTY son dibujos originales en pixel art (carpeta `iconos/`), generados con `python3 herramientas/iconos.py`. Son decorativos (`alt=""`), así que el lector de pantalla los salta. Para un juego nuevo, añade su dibujo en ese script con el mismo nombre que el `id` de su ficha.
+
+## Test de juegos
+
+La página test-juegos.html (con test.js) lee los juegos directamente de juegos-recomendados.html. Cada juego necesita su atributo `data-tema` (historia, accion, lucha, conduccion, rol, estrategia, cartas, terror, misterio, musica, tranquilo) para que el test lo recomiende. La página se genera con `python3 herramientas/test-juegos.py`.

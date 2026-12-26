@@ -27,7 +27,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="icono-32.png">
   <link rel="icon" type="image/png" sizes="512x512" href="icono.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="estilos.css?v=6">
+  <link rel="stylesheet" href="estilos.css?v=7">
   <script src="efectos.js?v=9" defer></script>
 </head>
 <body>
@@ -52,6 +52,7 @@
     <div class="contenedor titulo-pagina">
       <h1>Juegos recomendados</h1>
       <p>Los juegos accesibles que recomendamos para empezar, sobre todo si tienes discapacidad visual. ¿Quieres más? En la <a href="https://blindgaming.net/">Blind Gaming Database</a> hay cientos de juegos que se pueden jugar sin ver, con sus mods.</p>
+      <p class="enlace-test"><a class="boton" href="test-juegos.html">¿No sabes por dónde empezar? Haz el test de juegos</a></p>
       <p class="aviso-plataformas"><strong>Sobre las plataformas:</strong> muchos de estos juegos también están en otras consolas, pero aquí solo ponemos aquellas en las que de verdad se pueden jugar con sus opciones de accesibilidad.</p>
     </div>
   </header>
@@ -97,7 +98,7 @@
       <section class="bloque" aria-labelledby="titulo-lista">
         <h2 id="titulo-lista" class="solo-lector">Lista de juegos</h2>
         <ul class="ranking" role="list">
-          <li class="tarjeta" id="the-last-of-us-2" data-modo="original" data-acc="narrador navegacion sonidos" data-plat="ps pc" data-castellano="si">
+          <li class="tarjeta" id="the-last-of-us-2" data-modo="original" data-tema="historia accion terror" data-acc="narrador navegacion sonidos" data-plat="ps pc" data-castellano="si">
             <img class="icono-juego" src="iconos/the-last-of-us-2.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-the-last-of-us-2">The Last of Us Parte II</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Ayuda a la navegación · Sonidos de ayuda · Voces en castellano</p>
@@ -117,7 +118,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="the-last-of-us-1" data-modo="original" data-acc="narrador ad navegacion sonidos" data-plat="ps pc" data-castellano="si">
+          <li class="tarjeta" id="the-last-of-us-1" data-modo="original" data-tema="historia accion terror" data-acc="narrador ad navegacion sonidos" data-plat="ps pc" data-castellano="si">
             <img class="icono-juego" src="iconos/the-last-of-us-1.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-the-last-of-us-1">The Last of Us Parte I</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Audiodescripción · Ayuda a la navegación · Sonidos de ayuda · Voces en castellano</p>
@@ -134,7 +135,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="mortal-kombat-1" data-modo="original" data-acc="narrador ad navegacion sonidos" data-plat="ps xbox pc" data-castellano="si">
+          <li class="tarjeta" id="mortal-kombat-1" data-modo="original" data-tema="lucha" data-acc="narrador ad navegacion sonidos" data-plat="ps xbox pc" data-castellano="si">
             <img class="icono-juego" src="iconos/mortal-kombat-1.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-mortal-kombat-1">Mortal Kombat 1</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Audiodescripción · Ayuda a la navegación · Sonidos de ayuda · Voces en castellano</p>
@@ -152,7 +153,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="as-dusk-falls" data-modo="original" data-acc="narrador ad" data-plat="ps xbox pc" data-castellano="si">
+          <li class="tarjeta" id="as-dusk-falls" data-modo="original" data-tema="historia misterio" data-acc="narrador ad" data-plat="ps xbox pc" data-castellano="si">
             <img class="icono-juego" src="iconos/as-dusk-falls.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-as-dusk-falls">As Dusk Falls</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Audiodescripción · Voces en castellano</p>
@@ -170,7 +171,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="forza-motorsport" data-modo="original" data-acc="narrador navegacion sonidos" data-plat="xbox pc" data-castellano="no">
+          <li class="tarjeta" id="forza-motorsport" data-modo="original" data-tema="conduccion" data-acc="narrador navegacion sonidos" data-plat="xbox pc" data-castellano="no">
             <img class="icono-juego" src="iconos/forza-motorsport.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-forza-motorsport">Forza Motorsport</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Ayuda a la navegación · Sonidos de ayuda</p>
@@ -188,7 +189,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="brok-the-investigator" data-modo="original" data-acc="narrador ad sonidos" data-plat="ps xbox switch pc" data-castellano="no">
+          <li class="tarjeta" id="brok-the-investigator" data-modo="original" data-tema="accion misterio rol" data-acc="narrador ad sonidos" data-plat="ps xbox switch pc" data-castellano="no">
             <img class="icono-juego" src="iconos/brok-the-investigator.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-brok-the-investigator">Brok the Investigator</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Audiodescripción · Sonidos de ayuda</p>
@@ -207,7 +208,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="god-of-war-ragnarok" data-modo="original" data-acc="narrador ad navegacion sonidos" data-plat="ps pc" data-castellano="si">
+          <li class="tarjeta" id="god-of-war-ragnarok" data-modo="original" data-tema="accion historia" data-acc="narrador ad navegacion sonidos" data-plat="ps pc" data-castellano="si">
             <img class="icono-juego" src="iconos/god-of-war-ragnarok.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-god-of-war-ragnarok">God of War Ragnarök</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Audiodescripción · Ayuda a la navegación · Sonidos de ayuda · Voces en castellano</p>
@@ -232,7 +233,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="mortal-kombat-11" data-modo="original" data-acc="narrador sonidos" data-plat="ps xbox switch pc" data-castellano="no">
+          <li class="tarjeta" id="mortal-kombat-11" data-modo="original" data-tema="lucha" data-acc="narrador sonidos" data-plat="ps xbox switch pc" data-castellano="no">
             <img class="icono-juego" src="iconos/mortal-kombat-11.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-mortal-kombat-11">Mortal Kombat 11</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Sonidos de ayuda</p>
@@ -249,7 +250,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="street-fighter-6" data-modo="original" data-acc="sonidos" data-plat="ps xbox switch pc" data-castellano="no">
+          <li class="tarjeta" id="street-fighter-6" data-modo="original" data-tema="lucha" data-acc="sonidos" data-plat="ps xbox switch pc" data-castellano="no">
             <img class="icono-juego" src="iconos/street-fighter-6.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-street-fighter-6">Street Fighter 6</button></h3>
             <p class="etiquetas-juego">Original del juego · Sonidos de ayuda</p>
@@ -267,7 +268,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="stray-gods" data-modo="original" data-acc="ad" data-plat="ps xbox switch pc" data-castellano="no">
+          <li class="tarjeta" id="stray-gods" data-modo="original" data-tema="musica historia rol" data-acc="ad" data-plat="ps xbox switch pc" data-castellano="no">
             <img class="icono-juego" src="iconos/stray-gods.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-stray-gods">Stray Gods</button></h3>
             <p class="etiquetas-juego">Original del juego · Audiodescripción</p>
@@ -285,7 +286,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="slay-the-princess" data-modo="original" data-acc="narrador" data-plat="pc" data-castellano="no">
+          <li class="tarjeta" id="slay-the-princess" data-modo="original" data-tema="historia terror" data-acc="narrador" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/slay-the-princess.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-slay-the-princess">Slay the Princess: The Pristine Cut</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador</p>
@@ -303,7 +304,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="evidence-111" data-modo="original" data-acc="audio" data-plat="movil" data-castellano="no">
+          <li class="tarjeta" id="evidence-111" data-modo="original" data-tema="terror misterio historia" data-acc="audio" data-plat="movil" data-castellano="no">
             <img class="icono-juego" src="iconos/evidence-111.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-evidence-111">Evidence 111</button></h3>
             <p class="etiquetas-juego">Original del juego · Solo sonido</p>
@@ -321,7 +322,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="coloratura" data-modo="original" data-acc="sonidos" data-plat="ps pc" data-castellano="si">
+          <li class="tarjeta" id="coloratura" data-modo="original" data-tema="musica tranquilo accion" data-acc="sonidos" data-plat="ps pc" data-castellano="si">
             <img class="icono-juego" src="iconos/coloratura.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-coloratura">Coloratura</button></h3>
             <p class="etiquetas-juego">Original del juego · Sonidos de ayuda · Voces en castellano</p>
@@ -339,7 +340,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="marvels-wolverine" data-modo="original" data-acc="narrador ad navegacion sonidos" data-plat="ps" data-castellano="si">
+          <li class="tarjeta" id="marvels-wolverine" data-modo="original" data-tema="accion" data-acc="narrador ad navegacion sonidos" data-plat="ps" data-castellano="si">
             <img class="icono-juego" src="iconos/marvels-wolverine.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-marvels-wolverine">Marvel's Wolverine</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Audiodescripción · Ayuda a la navegación · Sonidos de ayuda · Voces en castellano</p>
@@ -359,7 +360,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="diablo-iv" data-modo="original" data-acc="narrador navegacion sonidos" data-plat="ps xbox pc" data-castellano="si">
+          <li class="tarjeta" id="diablo-iv" data-modo="original" data-tema="rol accion terror" data-acc="narrador navegacion sonidos" data-plat="ps xbox pc" data-castellano="si">
             <img class="icono-juego" src="iconos/diablo-iv.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-diablo-iv">Diablo IV</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Ayuda a la navegación · Sonidos de ayuda · Voces en castellano</p>
@@ -377,7 +378,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="pentiment" data-modo="original" data-acc="narrador navegacion" data-plat="xbox pc" data-castellano="no">
+          <li class="tarjeta" id="pentiment" data-modo="original" data-tema="historia misterio tranquilo" data-acc="narrador navegacion" data-plat="xbox pc" data-castellano="no">
             <img class="icono-juego" src="iconos/pentiment.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-pentiment">Pentiment</button></h3>
             <p class="etiquetas-juego">Original del juego · Narrador · Ayuda a la navegación</p>
@@ -397,7 +398,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="final-fantasy-vii" data-modo="mod" data-acc="narrador ad navegacion sonidos" data-plat="pc" data-castellano="no">
+          <li class="tarjeta" id="final-fantasy-vii" data-modo="mod" data-tema="rol historia" data-acc="narrador ad navegacion sonidos" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/final-fantasy-vii.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-final-fantasy-vii">Final Fantasy VII</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Audiodescripción · Ayuda a la navegación · Sonidos de ayuda</p>
@@ -417,7 +418,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="ace-attorney" data-modo="mod" data-acc="narrador navegacion" data-plat="pc" data-castellano="no">
+          <li class="tarjeta" id="ace-attorney" data-modo="mod" data-tema="misterio historia" data-acc="narrador navegacion" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/ace-attorney.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-ace-attorney">Phoenix Wright: Ace Attorney Trilogy</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación</p>
@@ -436,7 +437,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="the-quarry" data-modo="mod" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="si">
+          <li class="tarjeta" id="the-quarry" data-modo="mod" data-tema="terror historia" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="si">
             <img class="icono-juego" src="iconos/the-quarry.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-the-quarry">The Quarry</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación · Sonidos de ayuda · Voces en castellano</p>
@@ -455,7 +456,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="dragon-ball-z-kakarot" data-modo="mod" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="no">
+          <li class="tarjeta" id="dragon-ball-z-kakarot" data-modo="mod" data-tema="lucha accion rol" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/dragon-ball-z-kakarot.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-dragon-ball-z-kakarot">Dragon Ball Z: Kakarot</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación · Sonidos de ayuda</p>
@@ -474,7 +475,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="the-longest-journey" data-modo="mod" data-acc="narrador ad navegacion" data-plat="pc" data-castellano="no">
+          <li class="tarjeta" id="the-longest-journey" data-modo="mod" data-tema="historia misterio tranquilo" data-acc="narrador ad navegacion" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/the-longest-journey.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-the-longest-journey">The Longest Journey</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Audiodescripción · Ayuda a la navegación</p>
@@ -493,7 +494,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="stardew-valley" data-modo="mod" data-acc="narrador navegacion" data-plat="pc" data-castellano="no">
+          <li class="tarjeta" id="stardew-valley" data-modo="mod" data-tema="tranquilo" data-acc="narrador navegacion" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/stardew-valley.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-stardew-valley">Stardew Valley</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación</p>
@@ -513,7 +514,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="minecraft" data-modo="mod" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="no">
+          <li class="tarjeta" id="minecraft" data-modo="mod" data-tema="estrategia tranquilo" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/minecraft.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-minecraft">Minecraft (Java Edition)</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación · Sonidos de ayuda</p>
@@ -532,7 +533,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="hades" data-modo="mod" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="no">
+          <li class="tarjeta" id="hades" data-modo="mod" data-tema="accion" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/hades.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-hades">Hades</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación · Sonidos de ayuda</p>
@@ -551,7 +552,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="hades-ii" data-modo="mod" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="no">
+          <li class="tarjeta" id="hades-ii" data-modo="mod" data-tema="accion" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/hades-ii.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-hades-ii">Hades II</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación · Sonidos de ayuda</p>
@@ -571,7 +572,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="factorio" data-modo="mod" data-acc="narrador" data-plat="pc" data-castellano="no">
+          <li class="tarjeta" id="factorio" data-modo="mod" data-tema="estrategia" data-acc="narrador" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/factorio.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-factorio">Factorio</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador</p>
@@ -589,7 +590,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="crusader-kings-iii" data-modo="mod" data-acc="narrador" data-plat="pc" data-castellano="no">
+          <li class="tarjeta" id="crusader-kings-iii" data-modo="mod" data-tema="estrategia historia" data-acc="narrador" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/crusader-kings-iii.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-crusader-kings-iii">Crusader Kings III</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador</p>
@@ -607,7 +608,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="slay-the-spire" data-modo="mod" data-acc="narrador" data-plat="pc" data-castellano="no">
+          <li class="tarjeta" id="slay-the-spire" data-modo="mod" data-tema="cartas estrategia" data-acc="narrador" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/slay-the-spire.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-slay-the-spire">Slay the Spire</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador</p>
@@ -625,7 +626,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="final-fantasy-v" data-modo="mod" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="no">
+          <li class="tarjeta" id="final-fantasy-v" data-modo="mod" data-tema="rol" data-acc="narrador navegacion sonidos" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/final-fantasy-v.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-final-fantasy-v">Final Fantasy V Pixel Remaster</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación · Sonidos de ayuda</p>
@@ -644,7 +645,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="final-fantasy-vi" data-modo="mod" data-acc="narrador navegacion" data-plat="pc" data-castellano="no">
+          <li class="tarjeta" id="final-fantasy-vi" data-modo="mod" data-tema="rol historia" data-acc="narrador navegacion" data-plat="pc" data-castellano="no">
             <img class="icono-juego" src="iconos/final-fantasy-vi.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-final-fantasy-vi">Final Fantasy VI Pixel Remaster</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Ayuda a la navegación</p>
@@ -663,7 +664,7 @@
               </ul>
             </div>
           </li>
-          <li class="tarjeta" id="hearthstone" data-modo="mod" data-acc="narrador" data-plat="pc" data-castellano="si">
+          <li class="tarjeta" id="hearthstone" data-modo="mod" data-tema="cartas estrategia" data-acc="narrador" data-plat="pc" data-castellano="si">
             <img class="icono-juego" src="iconos/hearthstone.svg" alt="" width="48" height="48">
             <h3 class="titulo-juego"><button type="button" class="boton-desplegar" aria-expanded="false" aria-controls="juego-hearthstone">Hearthstone</button></h3>
             <p class="etiquetas-juego">Con mod · Narrador · Voces en castellano</p>

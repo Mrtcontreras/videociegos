@@ -54,6 +54,7 @@ s1=SEC('titulo-empezar','Empezar a jugar','Getting started',
     [('Para conducir: ','For driving: '),('a',JF+'#forza-motorsport','Forza Motorsport','Forza Motorsport'),('.','.')],
     [('Para una gran aventura: ','For a big adventure: '),('a',JF+'#the-last-of-us-2','The Last of Us Parte II','The Last of Us Part II'),('.','.')])+
  P(('En ','In '),('a',JF,'Juegos recomendados','Recommended games'),(' puedes filtrar por plataforma, por opciones de accesibilidad y por si está doblado al castellano.',' you can filter by platform, by accessibility options and by whether it has Spanish voices.'))+
+ P(('¿No lo tienes claro? Responde al ','Still not sure? Take the '),('a','test-juegos.html','test de juegos','game quiz'),(' y te decimos cuáles encajan contigo.',' and we’ll tell you which ones suit you.'))+
  Q('¿Es normal perderse al principio?','Is it normal to get lost at first?')+
  P(('Totalmente. Los primeros ratos son para aprender a orientarse por el sonido. Baja la dificultad, activa todas las ayudas sin complejos y date tiempo: se coge el truco antes de lo que parece.','Totally. The first sessions are for learning to find your way by sound. Lower the difficulty, turn on every assist without a second thought and give yourself time: you get the hang of it sooner than you’d think.')))
 
