@@ -16,13 +16,13 @@
     ver: "Ver la ficha completa", otra: "Volver a hacer el test", uno: "Te recomendamos 1 juego:", varios: " juegos que te recomendamos:", sig: "Siguiente", ant: "Anterior", porque: "Por qué: "
   };
   var NOMBRES = EN ? {
-    historia: "stories and choices", accion: "action and adventure", lucha: "fighting", conduccion: "driving", rol: "role-playing",
-    estrategia: "strategy", cartas: "cards", terror: "horror", misterio: "mystery", musica: "music", tranquilo: "relaxed",
+    aventura: "adventure", accion: "action-adventure", lucha: "fighting", conduccion: "racing", rol: "role-playing", roguelike: "roguelike",
+    estrategia: "strategy", simulacion: "simulation and building", cartas: "cards", terror: "horror", misterio: "mystery", musical: "musical", puzles: "puzzles",
     narrador: "reads menus and text", ad: "audio description", navegacion: "navigation help", sonidos: "sound cues",
     ps: "PlayStation", xbox: "Xbox", switch: "Switch", pc: "computer", movil: "phone", mod: "with a mod", original: "no mods needed", castellano: "Spanish voices"
   } : {
-    historia: "historia y decisiones", accion: "acción y aventura", lucha: "lucha", conduccion: "conducción", rol: "rol",
-    estrategia: "estrategia", cartas: "cartas", terror: "terror", misterio: "misterio", musica: "música", tranquilo: "tranquilo",
+    aventura: "aventura", accion: "acción y aventura", lucha: "lucha", conduccion: "conducción", rol: "rol", roguelike: "roguelike",
+    estrategia: "estrategia", simulacion: "simulación y construcción", cartas: "cartas", terror: "terror", misterio: "misterio", musical: "musical", puzles: "puzles",
     narrador: "lee menús y textos", ad: "audiodescripción", navegacion: "ayuda para moverte", sonidos: "sonidos de ayuda",
     ps: "PlayStation", xbox: "Xbox", switch: "Switch", pc: "ordenador", movil: "móvil", mod: "con mod", original: "sin mods", castellano: "voces en castellano"
   };

@@ -35,4 +35,4 @@ Los iconos de Juegos recomendados y VideocieGOTY son dibujos originales en pixel
 
 ## Test de juegos
 
-La página test-juegos.html (con test.js) lee los juegos directamente de juegos-recomendados.html. Cada juego necesita su atributo `data-tema` (historia, accion, lucha, conduccion, rol, estrategia, cartas, terror, misterio, musica, tranquilo) para que el test lo recomiende. La página se genera con `python3 herramientas/test-juegos.py`.
+La página test-juegos.html (con test.js) lee los juegos directamente de juegos-recomendados.html. Cada juego necesita su atributo `data-tema` (aventura, accion, lucha, rol, roguelike, conduccion, estrategia, simulacion, cartas, terror, misterio, musical, puzles) para que el test lo recomiende. La página se genera con `python3 herramientas/test-juegos.py`.
